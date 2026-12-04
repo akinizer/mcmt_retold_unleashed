@@ -76,16 +76,20 @@
         - art model: weapon removed (midas' touch)
     - Orpheus: offensive supporter that gains new abilities via techs
         - divineattack, hp+, range+, hackarmor+, archerlineupgrade, empowerer, healer
-        - lure / abardstale (default ability):
+        - BuildRateBonus (active by default)
+        - ABardsTale (default lure ability):
             - including (non-titan mythunits, cerberus, humansoldier); excluding (flying, fishingship and siegeweapon)
             - close proximity
-        - areaheal (ability, activated by enchantedhymn): 
-            - affects on units
-            - mid range 
-        - rangedattack / sonicblastatyack, rangedflyingattack / sonicblastattackflying (ability, activated by fatedarrows): 
+        - AreaHarvest (DivineBlood): blesses plants and improves farm gather rate in a range
+        - DamageBonusVsMyth (MonstrousRage)
+        - AreaHeal (HymnOfTheWildwood): mid range, heals units in a range
+        - SonicBlastAttack / SonicBlastAttackFlying (FatedArrows): 
             - including (anything not affectable by lure) 
             - bonus (mythunit)
             - projectile: projectileomniyoji
+        - HandAttack (EnchantedHymn): 
+            - usable on targets lured to melee range
+            - onhiteffect throw, area effect
     - Icarus: airborne bomber that is good against crowds and non-defensive structures
             - spd+, divineattack, area+, range+, bonusdamage, archerlineupgrade, siegelineupgrade
     - Iolaus: blazing rider of underworld, rewarded with a second chance after slaying hydra with heracles
@@ -1213,7 +1217,8 @@
     - Chinese: Baolei
     - Japanese: GuardHouse
 
-- OnmyojiUpgradeI,I,II,IV: enables additional abilities for Onmyoji (temple gather, shieldboost, areaheal)
+- OnmyojiUpgradeI,I,II,IV: enables additional abilities for Onmyoji (temple gather, shieldboost)
+- OnmyojiUpgradeIII: enables additional ability for Onmyoji (areaheal)
 - OnmyojiUpgradeV: enables additional ability for Onmyoji (banish) and enables HeadPriest (improved AbeNoSeimei) recruitable in abstactshrinejapanese
 - OraclesOfShinto: enables additional ability for Miko (ShrineBoost)
 

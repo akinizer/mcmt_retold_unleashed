@@ -399,7 +399,7 @@
 	</Iolaus>
 		<!--Greek-Myth-Demeter-->
 	<lykaonwolf>
-		<ability>AbilityMummy<chargetimeasrof>1</chargetimeasrof></ability>
+		<ability>AbilityLykaonWolf_FeralInfectionAttack<tech>PredatoryInstinct</tech><chargetimeasrof>1</chargetimeasrof></ability>
 	</lykaonwolf>
 		<!--Japanese-Myth-->
 	<Umibozu>

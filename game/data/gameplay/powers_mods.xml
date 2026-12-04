@@ -2021,6 +2021,16 @@
 		<abstractplacementtargettype>Unit</abstractplacementtargettype>
 		<unitaction>ChargedRangedAttack</unitaction>
 	</power>
+	<power name="AbilityLykaonWolf_FeralInfectionAttack" type="UnitAction">
+		<displaynameid>STR_ABILITY_FERALINFECTION</displaynameid>
+		<rolloverid>STR_ABILITY_FERALINFECTION_LR</rolloverid>
+		<icon>greek_demeter\static_color\technologies\predatory_instinct_icon.png</icon>
+		<placement enemy="">Unit</placement>
+		<abstractplacementtargettype>HumanSoldier</abstractplacementtargettype>
+		<abstractplacementtargettype>LogicalTypeMythUnitNotTitan</abstractplacementtargettype>
+		<abstractplacementtargettype>LogicalTypeVillagerNotHero</abstractplacementtargettype>
+		<unitaction>FeralInfectionAttack</unitaction>
+	</power>
 	<power name="AbilityManticoreBarrageMode" type="UnitAction">
 		<displaynameid>STR_ABILITY_MANTICORE</displaynameid>
 		<rolloverid>STR_ABILITY_MANTICORE_LR</rolloverid>

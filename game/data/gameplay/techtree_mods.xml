@@ -8581,9 +8581,7 @@
   </tech>
   <tech name="EnchantedHymn">
     <effects>
-      <effect type="Data" action="DamageBonusVsMyth" amount="2.5" subtype="MaximumRange" relativity="Absolute" mergeMode="add">
-        <target type="ProtoUnit">Orpheus</target></effect>
-      <effect type="Data" action="AreaHeal" amount="1.00" subtype="ActionEnable" relativity="Absolute" mergeMode="add">
+      <effect type="Data" action="HandAttack" amount="1.00" subtype="ActionEnable" relativity="Absolute" mergeMode="add">
         <target type="ProtoUnit">Orpheus</target></effect>
     </effects>
   </tech>
@@ -8608,6 +8606,8 @@
       <!---->
       <effect type="Data" protoaction="AreaHeal" amount="1.00" subtype="ProtoActionAdd" unittype="AreaHealContainer" relativity="Assign" mergeMode="add">
 				<target type="ProtoUnit">AbstractNymph</target></effect>
+      <effect type="Data" action="AreaHeal" amount="1.00" subtype="ActionEnable" relativity="Absolute" tooltipid="STR_TECH_HYMN_OF_THE_WILDWOOD_ORPHEUS_OVERRIDE" mergeMode="add">
+				<target type="ProtoUnit">Orpheus</target></effect>
     </effects>
   </tech>
   <tech name="GuidingFlame">
@@ -8685,6 +8685,9 @@
           <target type="ProtoUnit">LogicalTypeMythUnitNotTitan</target></effect>		
       <effect type="Data" amount="1.00" subtype="OnHitEffect" action="HandAttack" effecttype="Attach" duration="6.00" targettype="Unit" proto="VFXFire" relativity="Assign" mergeMode="add">
         <target type="ProtoUnit">LogicalTypeMythUnitNotTitan</target></effect>
+
+      <effect type="Data" action="DamageBonusVsMyth" amount="1.00" subtype="ActionEnable" relativity="Absolute" mergeMode="add">
+				<target type="ProtoUnit">Orpheus</target></effect>
     </effects>
   </tech>
   <tech name="LabyrinthOfMinos">
@@ -9321,6 +9324,8 @@
 				<target type="ProtoUnit">AbstractVillager</target></effect>
       <effect type="Data" amount="-1" subtype="TrainPoints" relativity="Absolute" mergeMode="add">
 				<target type="ProtoUnit">Hero</target></effect>
+      <effect type="Data" action="AreaHarvest" amount="1.00" subtype="ActionEnable" relativity="Absolute" tooltipid="STR_TECH_HYMN_OF_THE_DIVINEBLOOD_ORPHEUS_OVERRIDE" mergeMode="add">
+        <target type="ProtoUnit">Orpheus</target></effect>
     </effects>
   </tech>
   <tech name="VaultsOfErebus">

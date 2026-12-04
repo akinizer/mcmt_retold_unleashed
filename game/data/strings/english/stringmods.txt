@@ -4,6 +4,8 @@ ID = "STR_UNIT_KINGLYCAON_WOLF_SR"   ;   Str = "King of Arcadia"
 ID = "STR_UNIT_KINGLYCAON_WOLF_LR"   ;   Str = "The leader of Arcadian Kingdom has been cursed after finding a mysterious object fallen from sky and bearing mark of oni. His rage infected many royal servants and spread through whole nation until a master shinobi taught them how to control their feral instincts"
 
 ID = "STR_ACTION_FERALINFECTION_NAME"   ;   Str = "Feral Infection"
+ID = "STR_ABILITY_FERALINFECTION" ; Str = "Feral Infection"
+ID = "STR_ABILITY_FERALINFECTION_LR" ; Str = "Curses an enemy unit, dealing damage over time and causing it to rise as a Lykaon Villager on your side"
 
 // JAPANESE EXPANSION
 ID = "STR_UNIT_ASURENDA_NAME"   ;   Str = "Asurendra (Hero)"
@@ -1777,6 +1779,8 @@ ID = "STR_TECH_UPSTARTBOOST_NAME"   ;   Str = "Upstart Boost"
 ID = "STR_TECH_FRAG_GRENADE_OVERRIDE_TOOLTIP"   ;   Str = "Enables Chu Ko Nu grenade launcher action"
 ID = "STR_TECH_AVENGER_AXE_OVERRIDE"   ;   Str = "Avenger Blades now wound Human Military Units and reduce their attack speed for a duration"
 ID = "STR_TECH_XUANWU_FROSTBOLT_OVERRIDE"   ;   Str = "Strong currents draw Xuan Wu stronger and upgrade its projectile to Frost Bolts that freeze ships while swimming"
+ID = "STR_TECH_HYMN_OF_THE_WILDWOOD_ORPHEUS_OVERRIDE"   ;   Str = "Enables Orpheus Area Heal ability"
+ID = "STR_TECH_HYMN_OF_THE_DIVINEBLOOD_ORPHEUS_OVERRIDE"   ;   Str = "Enables Orpheus Area Harvest ability"
 
 // XL MAPS
 ID = "STR_MAP_ACROPOLIS_COLOSSAL_NAME" ;   Str = "Acropolis Colossal Map"

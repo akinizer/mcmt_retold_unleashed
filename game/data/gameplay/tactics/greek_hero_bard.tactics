@@ -4,6 +4,17 @@
     <type>AutoRangedModify</type>
   </action>
   <action>
+		<name stringid="STR_ACTION_HAND">HandAttack</name>
+		<type>Attack</type>
+		<rate type="LogicalTypeHandUnitsAttack">1.0</rate>
+		<attackaction>1</attackaction>
+		<handlogic>1</handlogic>
+		<forceareaattacktarget>1</forceareaattacktarget>
+		<anim>HandAttack</anim>
+		<onhiteffect type="Snare" duration="2" rate="0.85"></onhiteffect>
+		<impacteffect>effects\impacts\hack</impacteffect>
+	</action>
+  <action>
     <name stringid="STR_ACTION_SONICBLASTATTACK">SonicBlastAttack</name>
     <type>Attack</type>
     <attackaction>1</attackaction>
@@ -45,7 +56,7 @@
     <type>Lure</type>
     <attackaction>1</attackaction>
     <rangedlogic>1</rangedlogic>
-    <anim>Empower</anim>
+    <anim>Bored</anim>
     <reloadanim>Bored</reloadanim>
     <wateranim>BoredCinematic</wateranim>
     <landanim>BoredCinematic</landanim>
@@ -59,7 +70,8 @@
   <tactic>Default
     <action priority="100">SonicBlastAttackFlying</action>
     <action priority="90">SonicBlastAttack</action>
-    <action priority="80">ABardsTale</action>
+    <action priority="80">HandAttack</action>
+    <action priority="70">ABardsTale</action>    
     <action>DamageBonusVsMyth</action>
     <action>AreaHeal</action>
     <attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><attackmovetype>AbstractWall</attackmovetype></tactic>
