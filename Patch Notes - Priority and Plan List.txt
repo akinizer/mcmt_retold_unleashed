@@ -54,8 +54,18 @@ special:
 - ballista: ice lance switch mode
 - graviton tank: green laser (huan zhaowu ability), anti-building (crush divine), anti-armor (lure)
 - desolate tank: trail (drought), double projectile (vfx sand explosion)
+
+norse new civ hero:
 - storm thane: einheri model, horn ability summon heroes of ragnarok, thundercharge vfx, axe throw speed 10%, charge attack spawn lightning strike, kill increase rof, visualscale+
     - gravitational field: aoe, speed 0 solarshield vfx
+
+- Deadeye Frostbane
+    - hero quimichin
+    - switch mode:
+        - laser: anti-armor, mythunit ship building siege
+        - sniper: anti-unit
+        - nitrogenic grenade: onhiteffect freeze, splash, crusharmor-, dot
+        - vehicle hunt: onhiteffect convert, siege weapon
 
 === FACTION HEROES    
 japanese: oda nobunaga (harumoto, clan member), miyamoto musashi (kagemasa), drunkenfist (mummy walk anim, old man model, staff weapon, shinobi fist stun, punt aoe, arkantos shout taunt, high hack armor, medium pierce armor, low hp, dashattack caladria walk anim)
