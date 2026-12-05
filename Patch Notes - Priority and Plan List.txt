@@ -8,14 +8,54 @@ armory
     - detonators
     - warrior tribe
 
-orpheus
-- hera: ???
-- persephone: necromancer   
+tech:
+- heroslayer: bounty on killing hero
 
-cryotrooper: draugr, freeze laser, banish
-ballista: ice lance switch mode
-graviton tank: green laser (huan zhaowu ability), anti-building (crush divine), anti-armor (lure)
-desolate tank: trail (drought), double projectile (vfx sand explosion)
+building:
+- socket, armory model
+- gather gold
+- gather fish
+
+terrain creep trail
+- add creep to major gods
+- assign creep to protounit i.e building or trail
+- terrain creeps:
+    - GaiaCreep, DroughtLand, SwampLand, ArcadianMeadowCreep, WitherCreep, CorruptedGround, VolcanoGround
+- terrain effects (effect, tech, target):
+    - GaiaCreepHealAll: unitModify healrate, self
+    - GaiaCreepSpeedEffect: unitModify speed, Channels, self
+    - DroughtCreepEffect: unitModify constructionSuspended / maxHP, enemy
+    - ArcadianMeadowCreepDisableAttack: unitModify attackDisabled, everyone
+    - WitherSlow: unitmodify speed, enemy
+
+<unit name="StepFieryGroundCreep">
+    <animfile>vfx\projectiles\doesntexist.xml</animfile>
+    <obstructionradiusx>3.0000</obstructionradiusx>
+    <obstructionradiusz>3.0000</obstructionradiusz>
+    <lifespan>5.0000</lifespan>
+    <decay delay="1.0000" duration="0.1000"></decay>
+    <unittype>BuildingClass</unittype>
+    <unittype>Building</unittype>
+    <flag>NoHPBar</flag>
+    <flag>NotSelectable</flag>
+    <flag>NotSearchable</flag>
+    <flag>Invulnerable</flag>
+    <flag>Immoveable</flag>
+    <flag>NoIdleActions</flag>
+    <flag>NonAutoFormedUnit</flag>
+    <!--<flag>PaintTextureWhenPlacing</flag>-->
+    <flag>NonCollideable</flag>
+    <flag>PlaceAnywhere</flag>
+</unit>
+
+
+special:
+- cryotrooper: draugr, freeze laser, banish
+- ballista: ice lance switch mode
+- graviton tank: green laser (huan zhaowu ability), anti-building (crush divine), anti-armor (lure)
+- desolate tank: trail (drought), double projectile (vfx sand explosion)
+- storm thane: einheri model, horn ability summon heroes of ragnarok, thundercharge vfx, axe throw speed 10%, charge attack spawn lightning strike, kill increase rof, visualscale+
+    - gravitational field: aoe, speed 0 solarshield vfx
 
 === FACTION HEROES    
 japanese: oda nobunaga (harumoto, clan member), miyamoto musashi (kagemasa), drunkenfist (mummy walk anim, old man model, staff weapon, shinobi fist stun, punt aoe, arkantos shout taunt, high hack armor, medium pierce armor, low hp, dashattack caladria walk anim)
