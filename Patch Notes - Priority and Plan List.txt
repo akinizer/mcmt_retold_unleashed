@@ -50,22 +50,58 @@ terrain creep trail
 
 
 special:
-- cryotrooper: draugr, freeze laser, banish
 - ballista: ice lance switch mode
 - graviton tank: green laser (huan zhaowu ability), anti-building (crush divine), anti-armor (lure)
 - desolate tank: trail (drought), double projectile (vfx sand explosion)
 
-norse new civ hero:
-- storm thane: einheri model, horn ability summon heroes of ragnarok, thundercharge vfx, axe throw speed 10%, charge attack spawn lightning strike, kill increase rof, visualscale+
-    - gravitational field: aoe, speed 0 solarshield vfx
+landlord:
+- lordly tent
+    - tech trees: raider frenzy, wall, balanced
+        - frenzy: remove other techs, add tier I frenzy techs -> speed, rof, leech, kill bonus mobility
+        - tier I: remove other techs, add tier II frenzy techs 
+        - tier II: remove other techs, add tier III frenzy techs 
 
-- Deadeye Frostbane
-    - hero quimichin
-    - switch mode:
-        - laser: anti-armor, mythunit ship building siege
-        - sniper: anti-unit
-        - nitrogenic grenade: onhiteffect freeze, splash, crusharmor-, dot
-        - vehicle hunt: onhiteffect convert, siege weapon
+        - wall: remove other techs, add tier I wall techs -> armor, debuff, recovery, shield boost
+        - tier I: remove other techs, add tier II wall techs 
+        - tier II: remove other techs, add tier III wall techs 
+
+        - balanced: remove other techs, add tier I balanced techs -> damage, armor, hp, inverse-damage 
+        - tier I: remove other techs, add tier II balanced techs -> build techs
+        - tier II: remove other techs, add tier III balanced techs 
+
+norse new civ hero:
+- storm thane: einheri model, vfx thundercharge glow, visualscale+
+    - horn ability: summon heroes of ragnarok
+    - axe throw: statmodify speed 1.10
+    - dash attack: onhiteffect spawn lightningstrike
+    - chargedmodify: kill increase rof
+    - gravitational field: spawn rof container 1.80, vfx solar shield
+    - build: thane's weaponry: pick abilities, research upgrades, build limit 1
+
+- Deadeye Frostbane / Cryocommando
+    - hero quimichin / draugr
+    - sniper: anti-unit, default attack
+        - bonusdamage vs humansoldier
+
+    - freeze laser: building, unit, chargeaction
+        - bonusdamage vs mythunit,ship,building siege
+        - onhiteffect: banish mythunitnottitan
+        - onhiteffect: banish siegeweapon
+        - onhiteffect: convert snowman humansoldier,villagernothero
+    - nitrogenic grenade: unit, auxchargeaction
+        - areadamage
+        - onhiteffect: freeze, crusharmor-, dot, rof-
+    - vehicle hunt: vehicle, chargeaction
+        - onhiteffect: convert, siege weapon
+    - areaslow: unit
+        - vfx frost giant mist glow
+
+=== MAGE TOWER
+headmaster: barrier, reflect ranged, anti-unit attack, anti-armor attack, phoenix projectile onhiteffect firestorm
+circe: transmogrification abilities, crow form, cat form
+caladria: avian abilities, spawn sand tornado, chargedspawn scythian witch harpy
+lampades: plant abilities, summon carnivora, ondeath spawn mother carnivora
+servant: aquatic abilities, water projectile onhitefect tlalocan pilalr blast
 
 === FACTION HEROES    
 japanese: oda nobunaga (harumoto, clan member), miyamoto musashi (kagemasa), drunkenfist (mummy walk anim, old man model, staff weapon, shinobi fist stun, punt aoe, arkantos shout taunt, high hack armor, medium pierce armor, low hp, dashattack caladria walk anim)
