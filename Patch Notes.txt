@@ -325,21 +325,27 @@
         - RangedAttack: sends Harpy dependent to target
 - FutureTech Special Units:
     - WarArmory:
-        - MiningLoader: gold mining truck, slow, large capacity
-            - WarLoader: enables anti-infantry auto-targeting system
-            - WarLoaderII: upgrades weapon to anti-armor auto-targeting system
-        - ArachneChaosDrone: mechanical arachne variant, excels at espinage and sabotage, amphibious
-            - JumpAttack: jumps at and instakills non-hero human & trade units
-            - JumpAttackSiege: jumps at armored units [SiegeLineUpgraded, Ship]
-            - SelfDestructAttack: attaches to armored units, damage them until destruction, respawns
-        - ArachneSupressorDrone: amphibious, agile drone unit
-            - JumpAttack: instakill humans
-            - RangedAttack: gattling attack
-            - DefensiveTurret: dependant, anti-unit, effective vs MythUnits 
-        - HoverTank: hovering land unit, slow, anti-armor
-        - DeathTower:
-            - RangedAttack: semi-auto ProjectileBallistaShot, ProjectilePharaohPrisest (SchematicsOfAdeptusMechanikus), anit-unit
-            - BeamAttack (SchematicsOfAdeptusMechanikus) : tesla electric charge release, ProjectileLightning
+        - Vehicles:
+            - MiningLoader: gold mining truck, slow, large capacity
+                - WarLoader: enables anti-infantry auto-targeting system
+                - WarLoaderII: upgrades weapon to anti-armor auto-targeting system
+            - ArachneChaosDrone: mechanical arachne variant, excels at espinage and sabotage, amphibious
+                - JumpAttack: jumps at and instakills non-hero human & trade units
+                - JumpAttackSiege: jumps at armored units [SiegeLineUpgraded, Ship]
+                - SelfDestructAttack: attaches to armored units, damage them until destruction, respawns
+            - ArachneSupressorDrone: amphibious, agile drone unit
+                - JumpAttack: instakill humans
+                - RangedAttack: gattling attack
+                - DefensiveTurret: dependant, anti-unit, effective vs MythUnits 
+            - HoverTank: hovering land unit, slow, anti-armor
+            - DeathTower:
+                - RangedAttack: semi-auto ProjectileBallistaShot, ProjectilePharaohPrisest (SchematicsOfAdeptusMechanikus), anit-unit
+                - BeamAttack (SchematicsOfAdeptusMechanikus) : tesla electric charge release, ProjectileLightning
+        - Rifleman Infantries:
+            - RiflemanAutoGunner: medium range, high rof, strong against humans, effective against tougher units, based on gattling logic
+            - RiflemanSemiAutogunner: medium-long range, high rof, strong against humans, based on assault rifle logic
+            - RiflemanMinigunner: short-medium range, high rof, effective against humans, based on uzi logic
+            - RiflemanSniper: long range, low rof, strong against humans
 - FutureTech Special Techs:  
         - SchematicsOfAdeptusMechanikus:
             - HoverTank: speed+, amphibious, reflect

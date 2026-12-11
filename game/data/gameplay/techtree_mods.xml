@@ -3198,6 +3198,15 @@
           <target type="ProtoUnit">HoverTank</target></effect>
         <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
           <target type="ProtoUnit">DeathTower</target></effect>
+
+        <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+          <target type="ProtoUnit">RiflemanMinigunner</target></effect>
+        <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+          <target type="ProtoUnit">RiflemanSemiautogunner</target></effect>
+        <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+          <target type="ProtoUnit">RiflemanAutogunner</target></effect>
+        <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+          <target type="ProtoUnit">RiflemanSniper</target></effect>
       </effects>
     </tech>
 

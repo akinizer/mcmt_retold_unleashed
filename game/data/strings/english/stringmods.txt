@@ -360,6 +360,22 @@ ID = "STR_UNIT_HOVER_TANK_LR"   ;   Str = "Hover Tank is a floating artillery un
 ID = "STR_UNIT_HELEPOLIS_DEATH_TOWER_NAME"   ;   Str = "Death Tower"
 ID = "STR_UNIT_HELEPOLIS_DEATH_TOWER_VENERABLE_NAME"   ;   Str = "Venerable Death Tower"
 
+ID = "STR_UNIT_RIFLEMAN_AUTOGUNNER_NAME" ; Str = "Autogunner Rifleman"
+ID = "STR_UNIT_RIFLEMAN_AUTOGUNNER_LR" ; Str = "Heavy automatic infantry armed with a rapid-fire rotary cannon that unleashes a relentless stream of rounds."
+ID = "STR_UNIT_RIFLEMAN_AUTOGUNNER_SR" ; Str = "Rapid-fire rotary infantry."
+
+ID = "STR_UNIT_RIFLEMAN_MINIGUNNER_NAME" ; Str = "Minigunner Rifleman"
+ID = "STR_UNIT_RIFLEMAN_MINIGUNNER_LR" ; Str = "Light assault infantry armed with a rapid-fire submachine gun that sprays targets with high-velocity bursts."
+ID = "STR_UNIT_RIFLEMAN_MINIGUNNER_SR" ; Str = "Rapid-burst assault infantry."
+
+ID = "STR_UNIT_RIFLEMAN_SEMIAUTOGUNNER_NAME" ; Str = "Semi-Autogunner Rifleman"
+ID = "STR_UNIT_RIFLEMAN_SEMIAUTOGUNNER_LR" ; Str = "Versatile line infantry armed with a burst-fire rifle that delivers accurate three-round volleys."
+ID = "STR_UNIT_RIFLEMAN_SEMIAUTOGUNNER_SR" ; Str = "Three-round burst rifle infantry."
+
+ID = "STR_UNIT_RIFLEMAN_SNIPER_NAME" ; Str = "Sniper Rifleman"
+ID = "STR_UNIT_RIFLEMAN_SNIPER_LR" ; Str = "Long-range sharpshooter armed with a precision rifle that eliminates high-value targets from afar."
+ID = "STR_UNIT_RIFLEMAN_SNIPER_SR" ; Str = "Long-range precision infantry."
+
 // DEPLOYABLE UNITS
 ID = "STR_UNIT_NUKECANNON_NAME"   ;   Str = "Nuke Cannon"
 ID = "STR_UNIT_NUKECANNON_DEPLOYED_NAME"   ;   Str = "Nuke Cannon (Deployed)"

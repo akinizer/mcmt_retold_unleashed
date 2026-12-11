@@ -8446,9 +8446,9 @@
 			<rate type="Hero">1.0</rate>
 			<onhiteffect type="Stun" duration="5.00"></onhiteffect>
 			<onhiteffect type="Attach" targetunittype="Unit" proto="VFXStun" attachbone="vfx_top" duration="5.000000"></onhiteffect>
-		</protoaction>
-		
+		</protoaction>		
 	</unit>
+
 	<!-- Aztec Special Buildings -->
 	
 	<!-- CHEAT UNITS REWORK -->
@@ -12746,6 +12746,11 @@
 		<train row="0" column="2">ArachneSupressorDrone</train>
 		<train row="0" column="4">DeathTower</train>
 		<train row="0" column="5">HoverTank</train>
+		<train row="2" column="0">RiflemanMinigunner</train>
+		<train row="2" column="1">RiflemanSemiautogunner</train>
+		<train row="2" column="2">RiflemanAutogunner</train>
+		<train row="2" column="3">RiflemanSniper</train>
+
 		<tech row="1" column="0">ToolsOfTheTrade</tech>
 		<tech row="1" column="0">WarLoader</tech>
 		<tech row="1" column="0">WarLoaderII</tech>
@@ -23327,6 +23332,320 @@
 			<displayednumberprojectiles>4</displayednumberprojectiles>
 			<projectile>ProjectileChainLightning</projectile>
 			<active>0</active>
+		</protoaction>
+	</unit>
+	<unit name="RiflemanAutogunner" orderhint="5">
+		<displaynameid>STR_UNIT_RIFLEMAN_AUTOGUNNER_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_RIFLEMAN_AUTOGUNNER_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_RIFLEMAN_AUTOGUNNER_SR</shortrollovertextid>
+
+		<icon>resources\aztec\player_color\units\quimchin_spy_icon.png</icon>
+		<animfile>mcmt\units\futuretech\rifleman\rifleman_autogunner.xml</animfile>
+
+		<soundsetfile>spc\vo\kastor\kastor.xml</soundsetfile>
+		<obstructionradiusx>0.4900</obstructionradiusx>
+		<obstructionradiusz>0.4900</obstructionradiusz>
+		<impacttype>Armoured</impacttype>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>land</movementtype>
+		<turnrate>18.0000</turnrate>
+		<initialhitpoints>75.0000</initialhitpoints>
+		<maxhitpoints>75.0000</maxhitpoints>
+		<trainpoints>4.0000</trainpoints>
+		<weightclass>4</weightclass>
+		<populationcount>1</populationcount>
+		<maxvelocity>4.5000</maxvelocity>
+		
+		<los>22.0000</los>
+		<cost resourcetype="Wood">30.0000</cost>
+		<cost resourcetype="Gold">15.0000</cost>
+		<armor type="Hack" value="0.0500"></armor>
+		<armor type="Pierce" value="0.4500"></armor>
+		<armor type="Crush" value="0.9900"></armor>
+		<unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+		<unittype>LogicalTypeGarrisonInShips</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeVillagersAttack</unittype>
+		<unittype>LogicalTypeHandUnitsAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeMinimapFilterMilitary</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeHealed</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>MilitaryUnit</unittype>
+		<unittype>Unit</unittype>
+		<unittype>HumanSoldier</unittype>
+		<unittype>AbstractArcher</unittype>
+		<unittype>InfantryLineUpgraded</unittype>
+		<unittype>LogicalTypeConvertsHerds</unittype>
+		<unittype>LogicalTypeEarthquakeAttack</unittype>
+		<unittype>LogicalTypeValidMeteorTarget</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeParticipatesInBattlecries</unittype>
+		<unittype>LogicalTypeValidSpyTarget</unittype>
+		<unittype>LogicalTypeValidFrostTarget</unittype>
+		<unittype>LogicalTypeValidTraitorTarget</unittype>
+		<unittype>LogicalTypeValidShockwaveTarget</unittype>
+		<unittype>LogicalTypeValidBloodPactTarget</unittype>
+		<hotkeycontext>MilitaryAccel</hotkeycontext>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>ObscuredByUnits</flag>
+		<flag>CommonCommands</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<tactics>rangedattack.tactics</tactics>
+		<protoaction>
+			<name>RangedAttack</name>
+			<rof>1.300000</rof>
+			<damage type="Pierce">1.2000000</damage>
+			<damagebonus type="HumanSoldier">2.250000</damagebonus>
+			<damagebonus type="MythUnit">1.250000</damagebonus>
+			<damagebonus type="Hero">1.250000</damagebonus>
+			<maxrange>15.000000</maxrange>
+			<projectile>ProjectileBlowDart</projectile>
+			<maxheight>0</maxheight>
+			<perfectaccuracy>1</perfectaccuracy>
+		</protoaction>
+	</unit>
+	<unit name="RiflemanMinigunner" orderhint="5">
+		<displaynameid>STR_UNIT_RIFLEMAN_MINIGUNNER_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_RIFLEMAN_MINIGUNNER_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_RIFLEMAN_MINIGUNNER_SR</shortrollovertextid>
+		
+		<icon>resources\aztec\player_color\units\quimchin_spy_icon.png</icon>
+		<animfile>mcmt\units\futuretech\rifleman\rifleman_minigunner.xml</animfile>
+		
+		<soundsetfile>spc\vo\kastor\kastor.xml</soundsetfile>
+		<obstructionradiusx>0.4900</obstructionradiusx>
+		<obstructionradiusz>0.4900</obstructionradiusz>
+		<impacttype>Armoured</impacttype>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>land</movementtype>
+		<turnrate>18.0000</turnrate>
+		<initialhitpoints>75.0000</initialhitpoints>
+		<maxhitpoints>75.0000</maxhitpoints>
+		<trainpoints>4.0000</trainpoints>
+		<weightclass>4</weightclass>
+		<populationcount>1</populationcount>
+		<maxvelocity>4.5000</maxvelocity>
+		
+		<los>22.0000</los>
+		<cost resourcetype="Wood">30.0000</cost>
+		<cost resourcetype="Gold">15.0000</cost>
+		<armor type="Hack" value="0.0500"></armor>
+		<armor type="Pierce" value="0.4500"></armor>
+		<armor type="Crush" value="0.9900"></armor>
+		<unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+		<unittype>LogicalTypeGarrisonInShips</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeVillagersAttack</unittype>
+		<unittype>LogicalTypeHandUnitsAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeMinimapFilterMilitary</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeHealed</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>MilitaryUnit</unittype>
+		<unittype>Unit</unittype>
+		<unittype>HumanSoldier</unittype>
+		<unittype>AbstractArcher</unittype>
+		<unittype>InfantryLineUpgraded</unittype>
+		<unittype>LogicalTypeConvertsHerds</unittype>
+		<unittype>LogicalTypeEarthquakeAttack</unittype>
+		<unittype>LogicalTypeValidMeteorTarget</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeParticipatesInBattlecries</unittype>
+		<unittype>LogicalTypeValidSpyTarget</unittype>
+		<unittype>LogicalTypeValidFrostTarget</unittype>
+		<unittype>LogicalTypeValidTraitorTarget</unittype>
+		<unittype>LogicalTypeValidShockwaveTarget</unittype>
+		<unittype>LogicalTypeValidBloodPactTarget</unittype>
+		<hotkeycontext>MilitaryAccel</hotkeycontext>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>ObscuredByUnits</flag>
+		<flag>CommonCommands</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<tactics>rangedattack.tactics</tactics>
+		<protoaction>
+			<name>RangedAttack</name>
+			<rof>1.300000</rof>
+			<damage type="Pierce">3.0000000</damage>
+			<damagebonus type="HumanSoldier">1.500000</damagebonus>
+			<maxrange>12.000000</maxrange>
+			<projectile>ProjectileBlowDart</projectile>
+			<maxheight>0</maxheight>
+			<perfectaccuracy>1</perfectaccuracy>
+		</protoaction>
+	</unit>
+	<unit name="RiflemanSemiautogunner" orderhint="5">
+		<displaynameid>STR_UNIT_RIFLEMAN_SEMIAUTOGUNNER_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_RIFLEMAN_SEMIAUTOGUNNER_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_RIFLEMAN_SEMIAUTOGUNNER_SR</shortrollovertextid>
+
+		<icon>resources\aztec\player_color\units\quimchin_spy_icon.png</icon>
+		<animfile>mcmt\units\futuretech\rifleman\rifleman_semiautogunner.xml</animfile>
+		
+		<soundsetfile>spc\vo\kastor\kastor.xml</soundsetfile>
+		<obstructionradiusx>0.4900</obstructionradiusx>
+		<obstructionradiusz>0.4900</obstructionradiusz>
+		<impacttype>Armoured</impacttype>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>land</movementtype>
+		<turnrate>18.0000</turnrate>
+		<initialhitpoints>75.0000</initialhitpoints>
+		<maxhitpoints>75.0000</maxhitpoints>
+		<trainpoints>4.0000</trainpoints>
+		<weightclass>4</weightclass>
+		<populationcount>1</populationcount>
+		<maxvelocity>4.5000</maxvelocity>
+		
+		<los>22.0000</los>
+		<cost resourcetype="Wood">30.0000</cost>
+		<cost resourcetype="Gold">15.0000</cost>
+		<armor type="Hack" value="0.0500"></armor>
+		<armor type="Pierce" value="0.4500"></armor>
+		<armor type="Crush" value="0.9900"></armor>
+		<unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+		<unittype>LogicalTypeGarrisonInShips</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeVillagersAttack</unittype>
+		<unittype>LogicalTypeHandUnitsAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeMinimapFilterMilitary</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeHealed</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>MilitaryUnit</unittype>
+		<unittype>Unit</unittype>
+		<unittype>HumanSoldier</unittype>
+		<unittype>AbstractArcher</unittype>
+		<unittype>InfantryLineUpgraded</unittype>
+		<unittype>LogicalTypeConvertsHerds</unittype>
+		<unittype>LogicalTypeEarthquakeAttack</unittype>
+		<unittype>LogicalTypeValidMeteorTarget</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeParticipatesInBattlecries</unittype>
+		<unittype>LogicalTypeValidSpyTarget</unittype>
+		<unittype>LogicalTypeValidFrostTarget</unittype>
+		<unittype>LogicalTypeValidTraitorTarget</unittype>
+		<unittype>LogicalTypeValidShockwaveTarget</unittype>
+		<unittype>LogicalTypeValidBloodPactTarget</unittype>
+		<hotkeycontext>MilitaryAccel</hotkeycontext>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>ObscuredByUnits</flag>
+		<flag>CommonCommands</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<tactics>rangedattack.tactics</tactics>
+		<protoaction>
+			<name>RangedAttack</name>
+			<rof>1.300000</rof>
+			<damage type="Pierce">2.000000</damage>
+			<damagebonus type="HumanSoldier">2.250000</damagebonus>
+			<maxrange>18.000000</maxrange>
+			<projectile>ProjectileBlowDart</projectile>
+			<maxheight>0</maxheight>
+			<perfectaccuracy>1</perfectaccuracy>
+		</protoaction>
+	</unit>
+	<unit name="RiflemanSniper" orderhint="5">
+		<displaynameid>STR_UNIT_RIFLEMAN_SNIPER_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_RIFLEMAN_SNIPER_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_RIFLEMAN_SNIPER_SR</shortrollovertextid>
+
+		<icon>resources\aztec\player_color\units\quimchin_spy_icon.png</icon>
+		<animfile>mcmt\units\futuretech\rifleman\rifleman_sniper.xml</animfile>
+		
+		<soundsetfile>spc\vo\kastor\kastor.xml</soundsetfile>
+		<obstructionradiusx>0.4900</obstructionradiusx>
+		<obstructionradiusz>0.4900</obstructionradiusz>
+		<impacttype>Armoured</impacttype>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>land</movementtype>
+		<turnrate>18.0000</turnrate>
+		<initialhitpoints>75.0000</initialhitpoints>
+		<maxhitpoints>75.0000</maxhitpoints>
+		<trainpoints>4.0000</trainpoints>
+		<weightclass>4</weightclass>
+		<populationcount>1</populationcount>
+		<maxvelocity>4.5000</maxvelocity>
+		
+		<los>22.0000</los>
+		<cost resourcetype="Wood">30.0000</cost>
+		<cost resourcetype="Gold">15.0000</cost>
+		<armor type="Hack" value="0.0500"></armor>
+		<armor type="Pierce" value="0.4500"></armor>
+		<armor type="Crush" value="0.9900"></armor>
+		<unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+		<unittype>LogicalTypeGarrisonInShips</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeVillagersAttack</unittype>
+		<unittype>LogicalTypeHandUnitsAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeMinimapFilterMilitary</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeHealed</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>MilitaryUnit</unittype>
+		<unittype>Unit</unittype>
+		<unittype>HumanSoldier</unittype>
+		<unittype>AbstractArcher</unittype>
+		<unittype>InfantryLineUpgraded</unittype>
+		<unittype>LogicalTypeConvertsHerds</unittype>
+		<unittype>LogicalTypeEarthquakeAttack</unittype>
+		<unittype>LogicalTypeValidMeteorTarget</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeParticipatesInBattlecries</unittype>
+		<unittype>LogicalTypeValidSpyTarget</unittype>
+		<unittype>LogicalTypeValidFrostTarget</unittype>
+		<unittype>LogicalTypeValidTraitorTarget</unittype>
+		<unittype>LogicalTypeValidShockwaveTarget</unittype>
+		<unittype>LogicalTypeValidBloodPactTarget</unittype>
+		<hotkeycontext>MilitaryAccel</hotkeycontext>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>ObscuredByUnits</flag>
+		<flag>CommonCommands</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<tactics>rangedattack.tactics</tactics>
+		<protoaction>
+			<name>RangedAttack</name>
+			<rof>2.600000</rof>
+			<damage type="Pierce">35.000000</damage>
+			<damagebonus type="HumanSoldier">2.500000</damagebonus>
+			<maxrange>26.000000</maxrange>
+			<projectile>ProjectileBlowDart</projectile>
+			<maxheight>0</maxheight>
+			<perfectaccuracy>1</perfectaccuracy>
 		</protoaction>
 	</unit>
 

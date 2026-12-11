@@ -54,6 +54,7 @@ special:
 - graviton tank: green laser (huan zhaowu ability), anti-building (crush divine), anti-armor (lure)
 - desolate tank: trail (drought), double projectile (vfx sand explosion)
 - obelisk: tesla obelisk upgrade, lightning attack
+- beast commander: uses animals as projectiles, companion
 
 landlord:
 - lordly tent

@@ -1,0 +1,14 @@
+<animfile validation="strict">
+	<attachment>Hammer<include>shared\units\attachments\tool\tool_hammer.xml</include></attachment>
+	<attachment>Arrow<include>shared\units\attachments\arrow\arrow.xml</include></attachment>
+	<attachment>Weapon<include>aztec\units\attachments\dart_blower\dart_blower_z.xml</include></attachment>
+	<attachment>Shield<include>aztec\units\attachments\shield\shield_z_b.xml</include></attachment>
+	<component>ModelComp<assetreference type="TMModel"><file>aztec\units\archery\quimichin_spy\quimichin_spy</file></assetreference><attach name="Shield" attachpoint="shield"></attach></component>
+	<anim>Death<assetreference type="TMAnimation"><file>aztec\units\archery\quimichin_spy\anim\quimichin_spy_death</file></assetreference><component>ModelComp</component><attach name="weapon" attachpoint="weapon_idle"></attach></anim>
+	<anim>RangedAttack<assetreference type="TMAnimation"><file>aztec\units\archery\quimichin_spy\anim\quimichin_spy_rangedattack</file><tag type="Attack">0.45</tag><tag type="SpecificSoundSet" checkvisible="1" set="SwooshArrow">0.47</tag><tag type="Attack">0.56</tag><tag type="SpecificSoundSet" checkvisible="1" set="SwooshArrow">0.58</tag><tag type="Attack">0.67</tag><tag type="SpecificSoundSet" checkvisible="1" set="SwooshArrow">0.69</tag><tag type="Attack">0.78</tag><tag type="SpecificSoundSet" checkvisible="1" set="SwooshArrow">0.80</tag><tag type="Attack">0.89</tag><tag type="SpecificSoundSet" checkvisible="1" set="SwooshArrow">0.91</tag></assetreference><component>ModelComp</component><attach name="weapon" attachpoint="weapon_attack"></attach></anim>
+	<anim>Idle<assetreference type="TMAnimation"><file>aztec\units\archery\quimichin_spy\anim\quimichin_spy_idle</file></assetreference><component>ModelComp</component><attach name="weapon" attachpoint="weapon_idle"></attach></anim>
+	<anim>Bored<assetreference type="TMAnimation"><file>aztec\units\archery\quimichin_spy\anim\quimichin_spy_idlebored</file></assetreference><component>ModelComp</component><attach name="weapon" attachpoint="weapon_idle"></attach></anim>
+	<anim>Walk<assetreference type="TMAnimation"><file>aztec\units\archery\quimichin_spy\anim\quimichin_spy_walk</file></assetreference><component>ModelComp</component><attach name="weapon" attachpoint="weapon_idle"></attach></anim>
+	<anim>Flail<assetreference type="TMAnimation"><file>aztec\units\archery\quimichin_spy\anim\quimichin_spy_flail</file></assetreference><component>ModelComp</component><attach name="weapon" attachpoint="weapon_idle"></attach></anim>
+	<anim>Build<assetreference type="TMAnimation"><file>aztec\units\archery\quimichin_spy\anim\quimichin_spy_build</file><tag type="SpecificSoundSet" checkvisible="1" set="Build">0.99</tag></assetreference><component>ModelComp</component><attach name="Hammer" attachpoint="hammer"></attach></anim>
+</animfile>
