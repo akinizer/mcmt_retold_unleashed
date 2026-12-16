@@ -671,6 +671,10 @@ ID = "STR_BLD_SIEGE_WAR_ARMORY_NAME"   ;   Str = "War Armory"
 ID = "STR_BLD_SIEGE_WAR_ARMORY_LR"   ;   Str = "Advanced Technological Warfare Facility that utilizes finest scientists overseen by FutureTech and Prof. Daedelus. Choronos' grand scheme on World War III and creation of time machine allows technological supplies to transported into Ancient Era with the finest architectural designs of Daedalus who created the first Artifical Intelligence named Automaton. As the scientific warfare unleashes in the era of gods, civilizations start to invent their own contributions. This sudden breakthrough in the timeline pulls the attention of distant galaxies and specimens sleeping beneath the earth for eons..."
 ID = "STR_BLD_SIEGE_WAR_ARMORY_SR"   ;   Str = "Provides technological units and upgrades"
 
+ID = "STR_BLD_ARSENAL_DEPOT_NAME"   ;   Str = "Arsenal Depot"
+ID = "STR_BLD_ARSENAL_DEPOT_LR"   ;   Str = "A storage facility for special armory technologies"
+ID = "STR_BLD_ARSENAL_DEPOT_SR"   ;   Str = "Provides special civilization upgrades provided by artisans of KingdomTech"
+
 // SPECIAL UTILITY STRUCTURES
 ID = "STR_BLD_SONICDISRUPTORARRAY_NAME"   ;   Str = "Sonic Disruptor Array"
 ID = "STR_BLD_SONICDISRUPTORARRAY_SR"   ;   Str = "S.D.A"

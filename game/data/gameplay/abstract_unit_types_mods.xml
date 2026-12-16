@@ -56,5 +56,7 @@
     <abstractunittype>AbstractAcherusVile</abstractunittype>   
     <!--Structure Specific-->     
     <abstractunittype>AbstractFortification</abstractunittype>   
-    <abstractunittype>AbstractTypeWallOrTower</abstractunittype>   
+    <abstractunittype>AbstractTypeWallOrTower</abstractunittype>  
+    <!--Restriction--> 
+    <abstractunittype>LogicalTypeExcludeFromLokiSpawn</abstractunittype>   
 </abstractunittypesmods>

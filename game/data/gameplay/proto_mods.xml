@@ -1527,6 +1527,7 @@
 		<unittype>UnitClass</unittype>
 		<unittype>Unit</unittype>
 		<unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeEarthquakeAttack</unittype>
@@ -1622,6 +1623,7 @@
 		<unittype>UnitClass</unittype>
 		<unittype>Unit</unittype>
 		<unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeEarthquakeAttack</unittype>
@@ -1715,6 +1717,7 @@
 		<unittype>UnitClass</unittype>
 		<unittype>Unit</unittype>
 		<unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeEarthquakeAttack</unittype>
@@ -1934,6 +1937,7 @@
 		<unittype>UnitClass</unittype>
 		<unittype>Unit</unittype>
 		<unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -3519,6 +3523,7 @@
 		<unittype>MilitaryUnit</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitRanged</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 
 		<unittype>Unit</unittype>	
 		<unittype>UnitClass</unittype>	
@@ -4896,6 +4901,7 @@
 		<unittype>AbstractHealer</unittype>
         <unittype>MythUnit</unittype>
         <unittype>MythUnitRanged</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 
         <unittype>CountsTowardMilitaryScore</unittype>
         <unittype>LogicalTypeValidBoltTarget</unittype>
@@ -5122,6 +5128,7 @@
         <unittype>MythUnit</unittype>
         <unittype>MythUnitSiege</unittype>
         <unittype>AbstractSiegeWeapon</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 
         <unittype>CountsTowardMilitaryScore</unittype>
         <unittype>LogicalTypeValidBoltTarget</unittype>
@@ -5227,6 +5234,7 @@
         <unittype>UnitClass</unittype>
         <unittype>Unit</unittype>
         <unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 
         <unittype>CountsTowardMilitaryScore</unittype>
         <unittype>LogicalTypeValidBoltTarget</unittype>
@@ -5962,6 +5970,8 @@
 		<unittype>MythUnit</unittype>
 		<unittype>MilitaryUnit</unittype>
 		<unittype>UnitClass</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -6053,6 +6063,7 @@
 		<unittype>Ranged</unittype>
 		<unittype>AbstractDwarf</unittype>
 		<unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -6852,6 +6863,8 @@
 		<unittype>UnitClass</unittype>
 		<unittype>Unit</unittype>
 		<unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
 		<unittype>LogicalTypeEarthquakeAttack</unittype>
@@ -7156,6 +7169,8 @@
 		<unittype>Unit</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitMelee</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -7252,6 +7267,8 @@
 		<unittype>Unit</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitMelee</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -10473,6 +10490,8 @@
 		<unittype>MythUnitRanged</unittype>
 		<unittype>ArcherLineUpgraded</unittype>
 		<unittype>AbstractKuafu</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeLandMilitary</unittype>
 		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
 		<unittype>LogicalTypeNeededForVictory</unittype>
@@ -10534,6 +10553,64 @@
 <!---->
 
     <!--general buildings improvements-->
+	<unit name="ArsenalDepot">
+		<displaynameid>STR_BLD_ARSENAL_DEPOT_NAME</displaynameid>
+		<rollovertextid>STR_BLD_ARSENAL_DEPOT_LR</rollovertextid>
+		<shortrollovertextid>STR_BLD_ARSENAL_DEPOT_SR</shortrollovertextid>
+		<icon>resources\shared\static_color\buildings\armory_icon.png</icon>
+		<animfile>shared\buildings\props\market_stall\market_stall.xml</animfile>
+		<soundsetfile>shared\sfx\buildings\armory.xml</soundsetfile>
+		<obstructionradiusx>2.0000</obstructionradiusx>
+		<obstructionradiusz>2.0000</obstructionradiusz>
+		<impacttype>Wood</impacttype>
+		<screenshakeondestruction>0.300</screenshakeondestruction>
+		<movementtype>land</movementtype>
+		<initialhitpoints>600.0000</initialhitpoints>
+		<maxhitpoints>600.0000</maxhitpoints>
+		<trainpoints>40.0000</trainpoints>
+		<buildlimit>1.0000</buildlimit>
+		<los>9.0000</los>
+		<cost resourcetype="Gold">150.0000</cost>
+		<cost resourcetype="Wood">50.0000</cost>
+		<armor type="Hack" value="0.4000"></armor>
+		<armor type="Pierce" value="0.9000"></armor>
+		<armor type="Crush" value="0.0500"></armor>
+		<unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeBuildingsNotWalls</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeVillagersAttack</unittype>
+		<unittype>LogicalTypeHandUnitsAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeEarthquakeAttack</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>Unit</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeValidMeteorTarget</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeTartarianGateValidOverlapPlacement</unittype>
+		<unittype>LogicalTypeMinimapFilterEconomic</unittype>
+		<unittype>LogicalTypeBuildingThatCanBeEmpowered</unittype>
+		<unittype>LogicalTypeBuildingNotWonderOrTitan</unittype>
+		<unittype>LogicalTypeBuildingLarge</unittype>
+		<unittype>LogicalTypeDamageShading</unittype>
+		<unittype>LogicalTypeValidForestProtectionPlacement</unittype>
+		<unittype>LogicalTypeAffectedByBuildingChainAutoBuild</unittype>
+		<unittype>LogicalTypeBuildingThatConvertsConvertibles</unittype>
+		<hotkeycontext>ArmoryAccel</hotkeycontext>
+
+		<flag>CollidesWithProjectiles</flag>
+		<flag>Immoveable</flag>
+		<flag>ObscuresUnits</flag>
+		<flag>NoIdleActions</flag>
+		<flag>NonAutoFormedUnit</flag>
+		<flag>Doppled</flag>
+		<flag>SelectWithObstruction</flag>
+		<flag>PaintTextureWhenPlacing</flag>
+		<flag>FlattenGround</flag>
+		<flag>DynamicUpdate</flag>
+		<command row="1" column="1">CancelBuilding</command>
+		<command row="3" column="5">Delete</command>
+	</unit>
 	<unit name="SentryTower">
 		<unittype>ArcherLineUpgraded</unittype>
 		<unittype>LogicalTypeBuildingsThatShoot</unittype>
@@ -14543,6 +14620,7 @@
 		
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitRanged</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		
 		<unittype>AbstractVillager</unittype>
 		<unittype>AbstractKuafu</unittype>
@@ -16140,6 +16218,8 @@
 		<unittype>UnitClass</unittype>
 		<unittype>MilitaryUnit</unittype>
 		<unittype>Ranged</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -17797,7 +17877,8 @@
 	<unittype>Hero</unittype>
 	<unittype>LegendHero</unittype>
 	<unittype>HeroShadowUpgraded</unittype>
-	
+	<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 	<buildlimit>1</buildlimit>
 	
     <unittype>LogicalTypeConvertsHerds</unittype>
@@ -17937,6 +18018,8 @@
 		<unittype>UnitClass</unittype>
 		<unittype>MilitaryUnit</unittype>
 		<unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeAffectedByRestoration</unittype>
@@ -18431,7 +18514,7 @@
     <unittype>MythUnitRanged</unittype>
     <unittype>ArcherLineUpgraded</unittype>
     <unittype>AbstractArcher</unittype>    
-    <unittype>MythUnit</unittype>    
+    <unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
     <unittype>MythUnitRanged</unittype>    
 	
 	<flag>FlyingUnit</flag>
@@ -18639,7 +18722,8 @@
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitMelee</unittype>		
 		<unittype>AbstractInfantry</unittype>		
-		<unittype>InfantryLineUpgraded</unittype>		
+		<unittype>InfantryLineUpgraded</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>		
 		
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -19843,6 +19927,7 @@
 		
 		<unittype>AbstractTitan</unittype>
 		<unittype>MythUnit</unittype>		
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -19968,6 +20053,7 @@
 		<unittype>AbstractTitan</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitRanged</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -20094,6 +20180,7 @@
 		<unittype>AbstractTitan</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitMelee</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -20272,6 +20359,7 @@
 		<unittype>AbstractTitan</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitMelee</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -21092,6 +21180,7 @@
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitSiege</unittype>
 		<unittype>AbstractSiegeWeapon</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		
 		<maxcontained>6</maxcontained>
 		<containedhitpointbonus>50</containedhitpointbonus>
@@ -21177,6 +21266,7 @@
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitSiege</unittype>
 		<unittype>MythUnitMelee</unittype>		
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		
 		<unittype>Hero</unittype>
 		<unittype>LegendHero</unittype>
@@ -25543,6 +25633,8 @@
 		<unittype>Unit</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitMelee</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -25621,6 +25713,7 @@
 		<unittype>AbstractScout</unittype>
 		<unittype>AbstractCavalry</unittype>
 		<unittype>CavalryLineUpgraded</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		
 		<unittype>CountsTowardEconomicScore</unittype>
 		<unittype>LogicalTypeAffectedByRestoration</unittype>
@@ -26108,6 +26201,8 @@
 		<unittype>LogicalTypeMythUnitNotTitan</unittype>		
 		<unittype>LogicalTypeMythUnitNotFlying</unittype>
 		<unittype>CavalryLineUpgraded</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeConvertsHerds</unittype>
 		<unittype>LogicalTypeEarthquakeAttack</unittype>
 		<unittype>LogicalTypeValidMeteorTarget</unittype>
@@ -27779,6 +27874,8 @@
 		<unittype>MilitaryUnit</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>InfantryLineUpgraded</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeConvertsHerds</unittype>
 		<unittype>LogicalTypeEarthquakeAttack</unittype>
 		<unittype>LogicalTypeValidMeteorTarget</unittype>
@@ -27883,6 +27980,8 @@
 		<unittype>MilitaryUnit</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>InfantryLineUpgraded</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeConvertsHerds</unittype>
 		<unittype>LogicalTypeEarthquakeAttack</unittype>
 		<unittype>LogicalTypeValidMeteorTarget</unittype>
@@ -28154,9 +28253,9 @@
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitCavalry</unittype>
 		<unittype>AbstractCavalry</unittype>
-		<unittype>CavalryLineUpgraded</unittype>
-		
+		<unittype>CavalryLineUpgraded</unittype>		
 		<unittype>AbstractHealer</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
@@ -28892,6 +28991,7 @@
 
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitMelee</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 		
 		<unittype>Hero</unittype>
 		<unittype>HeroShadowUpgraded</unittype>
@@ -29966,6 +30066,8 @@
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>MythUnitMelee</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeConvertsHerds</unittype>
 		<unittype>LogicalTypeAffectedByRestoration</unittype>
 		<unittype>LogicalTypeValidMeteorTarget</unittype>
@@ -30152,6 +30254,8 @@
 		<unittype>Hero</unittype>
 		<unittype>MinorHero</unittype>
 		<unittype>HeroShadowUpgraded</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeConvertsHerds</unittype>
 		<unittype>LogicalTypeValidMeteorTarget</unittype>
 		<unittype>LogicalTypeValidTornadoAttack</unittype>
@@ -30269,6 +30373,8 @@
 		<unittype>AnimalOfSet</unittype>
 		<unittype>MythUnitMelee</unittype>
 		<unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeValidTraitorTarget</unittype>
 		<unittype>LogicalTypeVillagersAttackResponse</unittype>
 		<unittype>LogicalTypeValidShockwaveTarget</unittype>
@@ -30359,6 +30465,8 @@
         <unittype>MythUnit</unittype>
         <unittype>AbstractSiegeWeapon</unittype>
         <unittype>AbstractSiegeShip</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
         <buildlimit>3</buildlimit>
 
 		<rechargetime>18.0000</rechargetime>
@@ -32632,6 +32740,8 @@
 		<unittype>UnitClass</unittype>
 		<unittype>Unit</unittype>
 		<unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
@@ -34870,6 +34980,8 @@
 		<unittype>AbstractInfantry</unittype>
 		<unittype>InfantryLineUpgraded</unittype>
 		<unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeTrainableMythUnit</unittype>
 		<unittype>LogicalTypeMythUnitNotTitan</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
@@ -35007,6 +35119,8 @@
 		<unittype>Hero</unittype>
 		<unittype>MinorHero</unittype>
 		<unittype>HeroShadowUpgraded</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeTrainableMythUnit</unittype>
 		<unittype>LogicalTypeMythUnitNotTitan</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
@@ -35140,6 +35254,8 @@
 		<unittype>UnitClass</unittype>
 		<unittype>Unit</unittype>
 		<unittype>MythUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>
 		<unittype>LogicalTypeEarthquakeAttack</unittype>
@@ -35387,6 +35503,8 @@
 		<unittype>MilitaryUnit</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>AbstractTitan</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeConvertsHerds</unittype>
 		<unittype>LogicalTypeEarthquakeAttack</unittype>
 		<unittype>LogicalTypeValidMeteorTarget</unittype>
@@ -35540,6 +35658,8 @@
 		<unittype>MilitaryUnit</unittype>
 		<unittype>MythUnit</unittype>
 		<unittype>AbstractTitan</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeConvertsHerds</unittype>
 		<unittype>LogicalTypeEarthquakeAttack</unittype>
 		<unittype>LogicalTypeValidMeteorTarget</unittype>
@@ -39769,6 +39889,8 @@
 		<unittype>MythUnitRanged</unittype>
 		<unittype>MilitaryUnit</unittype>
 		<unittype>AbstractFlyingUnit</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+
 		<unittype>LogicalTypeMythicMythUnit</unittype>
 		<unittype>LogicalTypeGarrisonInShips</unittype>
 		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
@@ -40903,6 +41025,8 @@
 		<unittype>MilitaryUnit</unittype>
 		<unittype>UnitClass</unittype>
 		<unittype>Ranged</unittype>
+		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
+		
 		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeConvertsHerds</unittype>

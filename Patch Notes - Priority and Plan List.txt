@@ -1,16 +1,6 @@
 ==============================================================================
 ==================== PRIORITY-PLANS ==========================================
 ==============================================================================
-armory
-- build: arsenal depot
-    - dismount tactics
-    - spawn tactics
-    - detonators
-    - warrior tribe
-
-tech:
-- heroslayer: bounty on killing hero
-
 building:
 - socket, armory model
 - gather gold

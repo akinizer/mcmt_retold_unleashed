@@ -19,18 +19,6 @@
     
         <effect type="TechStatus" status="obtainable" mergeMode="add">MCMT_AmazonVanguards</effect>
 
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DetonatorsAtlantean</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsAtlantean" row="3" column="4" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DismountTacticsAtlantean</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsAtlantean" row="3" column="3" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DefensiveTacticsAtlantean</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsAtlantean" row="3" column="1" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
-
         <effect type="Data" amount="1.00" subtype="ProtoUnitFlag" flag="NonSolid" relativity="Assign" mergeMode="add">
           <target type="ProtoUnit">TownCenter</target></effect>
 
@@ -68,18 +56,6 @@
         <effect type="TechStatus" status="obtainable" mergeMode="add">ParthenonGuards</effect>
         <effect type="Data" amount="1.00" subtype="CommandAdd" tech="ParthenonGuards" row="0" column="5" relativity="Assign" mergeMode="add">
           <target type="ProtoUnit">TownCenter</target></effect>		
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DetonatorsGreek</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsGreek" row="3" column="4" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
-
-         <effect type="TechStatus" status="obtainable" mergeMode="add">DismountTacticsGreek</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsGreek" row="3" column="3" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DefensiveTacticsGreek</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsGreek" row="3" column="2" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>
         
         <effect type="TechStatus" status="active" mergeMode="add">WallConnectorToArcher</effect>
         <effect type="TechStatus" status="active" mergeMode="add">WallConnectorToCrusher</effect>
@@ -106,18 +82,6 @@
         <effect type="Data" amount="1.00" subtype="CommandAdd" tech="ManorGuards" row="0" column="5" relativity="Assign" mergeMode="add">
           <target type="ProtoUnit">TownCenter</target></effect>		
 
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DetonatorsNorse</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsNorse" row="3" column="4" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">AbstractArmory</target></effect>		
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DismountTacticsNorse</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsNorse" row="3" column="3" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">AbstractArmory</target></effect>	
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DefensiveTacticsNorse</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsNorse" row="3" column="2" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">AbstractArmory</target></effect>	
-
         <effect type="TechStatus" status="active" mergeMode="add">WallConnectorToArcher</effect>
         <effect type="TechStatus" status="active" mergeMode="add">WallConnectorToCrusher</effect>
         <effect type="TechStatus" status="active" mergeMode="add">WallConnectorToCharger</effect>
@@ -133,30 +97,14 @@
         <effect type="TechStatus" status="obtainable" mergeMode="add">OnmyojiUpgrade_II</effect>
         <effect type="TechStatus" status="obtainable" mergeMode="add">OnmyojiUpgrade_III</effect>
         <effect type="TechStatus" status="obtainable" mergeMode="add">OnmyojiUpgrade_IV</effect>
-        <effect type="TechStatus" status="obtainable" mergeMode="add">OnmyojiUpgrade_V</effect>
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DetonatorsJapanese</effect>
+        <effect type="TechStatus" status="obtainable" mergeMode="add">OnmyojiUpgrade_V</effect>        
         <!---->
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsJapanese" row="3" column="4" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>		        
         <effect type="Data" amount="1.00" subtype="CommandRemove" proto="Temple" relativity="Assign" mergeMode="add">
           <target type="ProtoUnit">VillagerJapanese</target></effect>
         <effect type="Data" amount="1.00" subtype="ProtoUnitFlag" flag="NonSolid" relativity="Assign" mergeMode="add">
           <target type="ProtoUnit">TownCenter</target></effect>      
         <!---->
         <effect type="SetName" proto="ShrineJapanese" newname="STR_BLD_SHRINE_LOCAL_NAME" mergeMode="add"></effect>
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DismountTacticsJapanese</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsJapanese" row="3" column="3" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DefensiveTacticsJapanese</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsJapanese" row="3" column="2" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
-        <!---->
-        <effect type="TechStatus" status="obtainable" mergeMode="add">ModernPipeNetworks</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="ModernPipeNetworks" row="3" column="1" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
           
         <effect type="TechStatus" status="obtainable" mergeMode="add">ShrineOfferings_I</effect>
         <effect type="TechStatus" status="obtainable" mergeMode="add">ShrineOfferings_II</effect>
@@ -178,25 +126,7 @@
       <effects>        
         <effect type="Data" amount="1.00" subtype="ProtoUnitFlag" flag="NonSolid" relativity="Assign" mergeMode="add">
           <target type="ProtoUnit">TownCenter</target></effect>
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DetonatorsChinese</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsChinese" row="3" column="4" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>		
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DismountTacticsChinese</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsChinese" row="3" column="3" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DefensiveTacticsChinese</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsChinese" row="3" column="2" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
       </effects>
-    </tech>
-    <tech name="ClassicalAgeChinese">
-      <effects>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="MCMT_WarriorTribe" row="3" column="0" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
-      </effects>    
     </tech>
     <tech name="HeroicAgeChinese">
       <effects>
@@ -220,18 +150,6 @@
       <effects>        
         <effect type="Data" amount="1.00" subtype="ProtoUnitFlag" flag="NonSolid" relativity="Assign" mergeMode="add">
           <target type="ProtoUnit">TownCenter</target></effect>
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DetonatorsEgyptian</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsEgyptian" row="3" column="4" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
-
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DismountTacticsEgyptian</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsEgyptian" row="3" column="3" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
-          
-        <effect type="TechStatus" status="obtainable" mergeMode="add">DefensiveTacticsEgyptian</effect>
-        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsEgyptian" row="3" column="2" relativity="Assign" mergeMode="add">
-          <target type="ProtoUnit">Armory</target></effect>	
 
         <effect type="TechStatus" status="active" mergeMode="add">WallConnectorToArcher</effect>
         <effect type="TechStatus" status="active" mergeMode="add">WallConnectorToCrusher</effect>
@@ -2699,8 +2617,7 @@
 
         <effect type="TechStatus" status="obtainable">MCMT_ArtilleryTraining</effect>   
         <effect type="TechStatus" status="obtainable">MCMT_LevyTerracottaSoldiers</effect>   
-        <effect type="TechStatus" status="obtainable">MCMT_ConscriptTerracottaSoldiers</effect>   
-        <effect type="TechStatus" status="obtainable">MCMT_WarriorTribe</effect>           
+        <effect type="TechStatus" status="obtainable">MCMT_ConscriptTerracottaSoldiers</effect>          
         <!--TechBuilding FutureTech-->
         <effect type="TechStatus" status="obtainable">MCMT_DivineArmaments</effect>
         <effect type="TechStatus" status="obtainable">MCMT_NanofiberPlatings</effect>
@@ -3123,6 +3040,7 @@
       <flag>Persistent</flag>
       <flag>HideAllNotifications</flag>
       <flag>HideFromDialogs</flag>
+      <flag>NeverAutoResearch</flag>
       <effects>
         <effect type="TechStatus" status="obtainable">GoldenApplesHesperides</effect>
         <effect type="Data" amount="1.00" subtype="CommandAdd" tech="GoldenApplesHesperides" row="1" column="0" relativity="Assign">
@@ -3137,6 +3055,7 @@
       <icon>resources\tech\activate_tech.jpg</icon>
       <flag>NoTextMessage</flag>
       <flag>HideFromDialogs</flag>
+      <flag>NeverAutoResearch</flag>
       <cost resourcetype="Wood">500.0000</cost>
       <cost resourcetype="Gold">100.0000</cost>
       <cost resourcetype="Favor">10.0000</cost>
@@ -3706,7 +3625,7 @@
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
     <prereqs>
-      <typecount unit="TechBuilding" count="0.00" state="aliveState" operator="gt"></typecount>
+      <typecount unit="ArsenalDepot" count="0.00" state="aliveState" operator="gt"></typecount>
     </prereqs>
     <effects>
       <!-- ultimate -->        
@@ -3738,7 +3657,7 @@
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
     <prereqs>
-      <typecount unit="TechBuilding" count="0.00" state="aliveState" operator="gt"></typecount>
+      <typecount unit="ArsenalDepot" count="0.00" state="aliveState" operator="gt"></typecount>
     </prereqs>
     <effects>
       <!-- ultimate -->        
@@ -3768,7 +3687,7 @@
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
     <prereqs>
-      <typecount unit="TechBuilding" count="0.00" state="aliveState" operator="gt"></typecount>
+      <typecount unit="ArsenalDepot" count="0.00" state="aliveState" operator="gt"></typecount>
     </prereqs>
     <effects>
       <!-- ultimate -->        
@@ -3802,7 +3721,7 @@
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
     <prereqs>
-      <typecount unit="TechBuilding" count="0.00" state="aliveState" operator="gt"></typecount>
+      <typecount unit="ArsenalDepot" count="0.00" state="aliveState" operator="gt"></typecount>
     </prereqs>
     <effects>
       <!-- ultimate -->        
@@ -3836,7 +3755,7 @@
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
     <prereqs>
-      <typecount unit="TechBuilding" count="0.00" state="aliveState" operator="gt"></typecount>
+      <typecount unit="ArsenalDepot" count="0.00" state="aliveState" operator="gt"></typecount>
     </prereqs>
     <effects>
       <!-- ultimate -->        
@@ -3868,7 +3787,7 @@
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
     <prereqs>
-      <typecount unit="TechBuilding" count="0.00" state="aliveState" operator="gt"></typecount>
+      <typecount unit="ArsenalDepot" count="0.00" state="aliveState" operator="gt"></typecount>
     </prereqs>
     <effects>
       <!-- ultimate -->        
@@ -3901,6 +3820,7 @@
     <cost resourcetype="Favor">15.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
 		
 		<effects><effect type="TechStatus" status="obtainable">MCMT_Landlord_Respawn</effect></effects>
 	</tech>
@@ -3911,6 +3831,7 @@
 		<flag>Volatile</flag>
 		<flag>Persistent</flag>
 		<flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
 		<prereqs>
 			<typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
 			<typecount unit="Landlord" count="1.00" state="aliveState" operator="lt"></typecount>
@@ -3933,6 +3854,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeIsis</techstatus></prereqs>
     <effects>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute"><target type="ProtoUnit">Qebehsenuef</target></effect>
@@ -3946,6 +3868,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">MCMT_Falcon_Guardian</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -3967,6 +3890,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeSet</techstatus></prereqs>
     <effects>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute"><target type="ProtoUnit">Akhenaten</target></effect>
@@ -3984,6 +3908,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">MCMT_Rise_of_Akhenaten</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4005,6 +3930,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeRa</techstatus></prereqs>
     <effects>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute"><target type="ProtoUnit">Noah</target></effect>
@@ -4019,6 +3945,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">MCMT_EgyptianRenovation</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4056,6 +3983,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeAztec</techstatus></prereqs>
     <effects>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute"><target type="ProtoUnit">ShamanHero</target></effect>
@@ -4069,6 +3997,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">MCMT_ShamanCouncil</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4092,6 +4021,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeNorse</techstatus></prereqs>
     <effects>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute"><target type="ProtoUnit">BrunnhildeMounted</target></effect>
@@ -4105,6 +4035,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">MCMT_BrunnhildesCalling</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4125,6 +4056,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeHades</techstatus></prereqs>
     <effects>
       <effect type="TechStatus" status="obtainable">TheWisemen_Respawn_Sokrates</effect>
@@ -4140,6 +4072,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgeHades</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4156,6 +4089,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgeHades</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4172,6 +4106,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgeHades</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4188,6 +4123,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgeHades</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4208,6 +4144,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeZeus</techstatus></prereqs>
     <effects>
       <effect type="TechStatus" status="obtainable">Oracle_Respawn_PythiaTheAscended</effect>
@@ -4223,6 +4160,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgeZeus</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4244,6 +4182,7 @@
     <cost resourcetype="Gold">200.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <effects>
       <effect type="CreateUnit" unit="GuardiansOfOracle" generator="PythiaTheAscended">
         <pattern type="Leaving" speed="0.00" radius="10.00" quantity="5.00" minradius="0.00">
@@ -4261,6 +4200,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgePoseidon</techstatus></prereqs>
     <effects>
       <effect type="TechStatus" status="obtainable">MCMT_Euphemus_Respawn</effect>
@@ -4274,6 +4214,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgePoseidon</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4295,6 +4236,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeNuwa</techstatus></prereqs>
     <effects>
       <effect type="TechStatus" status="obtainable">MCMT_ZhenSu_Respawn</effect>
@@ -4308,6 +4250,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgeNuwa</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4330,6 +4273,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeShennong</techstatus></prereqs>
     <effects>
       <effect type="TechStatus" status="obtainable">MCMT_Mulan_Hu_Respawn</effect>
@@ -4343,6 +4287,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgeShennong</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4364,6 +4309,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeFuxi</techstatus></prereqs>
     <effects>
       <effect type="TechStatus" status="obtainable">MCMT_Master_Confucius_Respawn</effect>
@@ -4377,6 +4323,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgeFuxi</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4399,6 +4346,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeGaia</techstatus></prereqs>
     <effects>
       <effect type="TechStatus" status="obtainable">MCMT_Acherus_Vile_Respawn</effect>
@@ -4413,6 +4361,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgeGaia</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4435,6 +4384,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeKronos</techstatus></prereqs>
     <effects>
       <effect type="TechStatus" status="obtainable">MCMT_Khrone_Respawn</effect>
@@ -4448,6 +4398,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgeKronos</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4470,6 +4421,7 @@
     <cost resourcetype="Favor">815.0000</cost>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs><techstatus status="Active">ArchaicAgeOranos</techstatus></prereqs>
     <effects>
       <effect type="TechStatus" status="obtainable">MCMT_ArgosTheUnmaker_Respawn</effect>
@@ -4483,6 +4435,7 @@
     <flag>Volatile</flag>
     <flag>Persistent</flag>
     <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <techstatus status="Active">ArchaicAgeOranos</techstatus>
       <typecount unit="AbstractTownCenter" count="0.00" state="aliveState" operator="gt"></typecount>
@@ -4981,6 +4934,195 @@
 	<!-- KINGDOM OF IRONHAMMER /// DWARVEN FORGE RESEARCHES -->
 	 
 	<!--Development Techs-->
+  <tech name="EnableArsenalDepot" mergeMode="add">
+    <status>OBTAINABLE</status>
+    <delay>0.5000</delay>
+    <flag>Volatile</flag> 
+    <flag>Persistent</flag>
+    <flag>HideAllNotifications</flag>
+    <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
+    <prereqs>
+      <typecount unit="AbstractArmory" count="1.00" state="aliveState" operator="gte"></typecount>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ArsenalDepot</target></effect>
+      <effect type="Data" amount="1.00" subtype="CommandAdd" proto="ArsenalDepot" row="3" column="3" relativity="Assign">
+        <target type="ProtoUnit">AbstractArmory</target></effect>	
+      <effect type="TechStatus" status="obtainable">InitiateArsenalDepotGreek</effect>
+      <effect type="TechStatus" status="obtainable">InitiateArsenalDepotEgyptian</effect>
+      <effect type="TechStatus" status="obtainable">InitiateArsenalDepotNorse</effect>
+      <effect type="TechStatus" status="obtainable">InitiateArsenalDepotAtlantean</effect>
+      <effect type="TechStatus" status="obtainable">InitiateArsenalDepotChinese</effect>
+      <effect type="TechStatus" status="obtainable">InitiateArsenalDepotJapanese</effect>
+    </effects>
+  </tech>
+  <tech name="InitiateArsenalDepotGreek" mergeMode="add">
+    <status>UNOBTAINABLE</status>
+    <delay>0.5000</delay>
+    <flag>Volatile</flag> 
+    <flag>Persistent</flag>
+    <flag>HideAllNotifications</flag>
+    <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
+    <prereqs>
+      <techstatus status="Active">ArchaicAgeGreek</techstatus>
+      <typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
+    </prereqs>
+    <effects>
+      <effect type="TechStatus" status="obtainable">DetonatorsGreek</effect>
+      <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsGreek" row="0" column="0" relativity="Assign">
+        <target type="ProtoUnit">ArsenalDepot</target></effect>	
+
+      <effect type="TechStatus" status="obtainable">DismountTacticsGreek</effect>
+      <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsGreek" row="0" column="1" relativity="Assign">
+        <target type="ProtoUnit">ArsenalDepot</target></effect>	
+
+      <effect type="TechStatus" status="obtainable">DefensiveTacticsGreek</effect>
+      <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsGreek" row="0" column="2" relativity="Assign">
+        <target type="ProtoUnit">ArsenalDepot</target></effect>
+    </effects>
+  </tech>
+  <tech name="InitiateArsenalDepotEgyptian" mergeMode="add">
+    <status>UNOBTAINABLE</status>
+    <delay>0.5000</delay>
+    <flag>Volatile</flag> 
+    <flag>Persistent</flag>
+    <flag>HideAllNotifications</flag>
+    <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
+    <prereqs>
+      <techstatus status="Active">ArchaicAgeEgyptian</techstatus>
+      <typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
+    </prereqs>
+    <effects>
+       <effect type="TechStatus" status="obtainable">DetonatorsEgyptian</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsEgyptian" row="0" column="0" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+
+        <effect type="TechStatus" status="obtainable">DismountTacticsEgyptian</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsEgyptian" row="0" column="1" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+          
+        <effect type="TechStatus" status="obtainable">DefensiveTacticsEgyptian</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsEgyptian" row="0" column="2" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+    </effects>
+  </tech>
+  <tech name="InitiateArsenalDepotNorse" mergeMode="add">
+    <status>UNOBTAINABLE</status>
+    <delay>0.5000</delay>
+    <flag>Volatile</flag> 
+    <flag>Persistent</flag>
+    <flag>HideAllNotifications</flag>
+    <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
+    <prereqs>
+      <techstatus status="Active">ArchaicAgeNorse</techstatus>
+      <typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
+    </prereqs>
+    <effects>
+       <effect type="TechStatus" status="obtainable">DetonatorsNorse</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsNorse" row="0" column="0" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>		
+
+        <effect type="TechStatus" status="obtainable">DismountTacticsNorse</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsNorse" row="0" column="1" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+
+        <effect type="TechStatus" status="obtainable">DefensiveTacticsNorse</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsNorse" row="0" column="2" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+    </effects>
+  </tech>
+  <tech name="InitiateArsenalDepotAtlantean" mergeMode="add">
+    <status>UNOBTAINABLE</status>
+    <delay>0.5000</delay>
+    <flag>Volatile</flag> 
+    <flag>Persistent</flag>
+    <flag>HideAllNotifications</flag>
+    <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
+    <prereqs>
+      <techstatus status="Active">ArchaicAgeAtlantean</techstatus>
+      <typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
+    </prereqs>
+    <effects>
+       <effect type="TechStatus" status="obtainable">DetonatorsAtlantean</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsAtlantean" row="0" column="0" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+
+        <effect type="TechStatus" status="obtainable">DismountTacticsAtlantean</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsAtlantean" row="0" column="1" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+
+        <effect type="TechStatus" status="obtainable">DefensiveTacticsAtlantean</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsAtlantean" row="0" column="2" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+    </effects>
+  </tech>
+  <tech name="InitiateArsenalDepotChinese" mergeMode="add">
+    <status>UNOBTAINABLE</status>
+    <delay>0.5000</delay>
+    <flag>Volatile</flag> 
+    <flag>Persistent</flag>
+    <flag>HideAllNotifications</flag>
+    <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
+    <prereqs>
+      <techstatus status="Active">ArchaicAgeChinese</techstatus>
+      <typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
+    </prereqs>
+    <effects>
+      <effect type="TechStatus" status="obtainable">DetonatorsChinese</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsChinese" row="0" column="0" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>		
+
+        <effect type="TechStatus" status="obtainable">DismountTacticsChinese</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsChinese" row="0" column="1" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+
+        <effect type="TechStatus" status="obtainable">DefensiveTacticsChinese</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsChinese" row="0" column="2" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+
+        <effect type="TechStatus" status="obtainable">MCMT_WarriorTribe</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="MCMT_WarriorTribe" row="0" column="5" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+    </effects>
+  </tech>
+  <tech name="InitiateArsenalDepotJapanese" mergeMode="add">
+    <status>UNOBTAINABLE</status>
+    <delay>0.5000</delay>
+    <flag>Volatile</flag> 
+    <flag>Persistent</flag>
+    <flag>HideAllNotifications</flag>
+    <flag>HideFromDialogs</flag>
+    <flag>NeverAutoResearch</flag>
+    <prereqs>
+      <techstatus status="Active">ArchaicAgeJapanese</techstatus>
+      <typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
+    </prereqs>
+    <effects>
+      <effect type="TechStatus" status="obtainable">DetonatorsJapanese</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DetonatorsJapanese" row="0" column="0" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>		        
+          
+        <effect type="TechStatus" status="obtainable">DismountTacticsJapanese</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DismountTacticsJapanese" row="0" column="1" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+
+        <effect type="TechStatus" status="obtainable">DefensiveTacticsJapanese</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="DefensiveTacticsJapanese" row="0" column="2" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+        <!---->
+        <effect type="TechStatus" status="obtainable">ModernPipeNetworks</effect>
+        <effect type="Data" amount="1.00" subtype="CommandAdd" tech="ModernPipeNetworks" row="0" column="5" relativity="Assign">
+          <target type="ProtoUnit">ArsenalDepot</target></effect>	
+    </effects>
+  </tech>
+
 	<tech name="MCMT_RecruitingMountainDwarves" mergeMode="add">
 		<displaynameid>STR_TECH_RECRUITING_MOUNTAINDWARVES_NAME</displaynameid>
 		<rollovertextid>STR_TECH_RECRUITING_MOUNTAINDWARVES_LR</rollovertextid>
@@ -4988,6 +5130,7 @@
 		<status>UNOBTAINABLE</status>
 		<flag>CountsTowardEconomicScore</flag>
 		<flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
 		<prereqs><typecount unit="DwarvenArmory" count="0.00" state="aliveState" operator="gt"></typecount></prereqs>
 		<researchpoints>3.0000</researchpoints>
 		<cost resourcetype="Gold">300.0000</cost>
@@ -5008,13 +5151,13 @@
 		</effects>		
 	</tech>
 	<tech name="MCMT_ArchitectsOfMarley" mergeMode="add">
-		<flag>NeverAutoResearch</flag>
 		<displaynameid>STR_TECH_ARCHITECTS_OF_MARLEY_NAME</displaynameid>
 		<rollovertextid>STR_TECH_ARCHITECTS_OF_MARLEY_LR</rollovertextid>
 		<icon>resources\tech\architect_marley.png</icon>
 		<status>UNOBTAINABLE</status>
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
     <prereqs>
       <specificage>MythicAge</specificage>
       <techstatus status="Active">Architects</techstatus>
@@ -5085,13 +5228,13 @@
   </tech>
 
   <tech name="MCMT_AdvancedFortifications_I" mergeMode="add">
-    <flag>NeverAutoResearch</flag>
 		<displaynameid>STR_TECH_ADVANCEDFORTIFICATIONS_I_NAME</displaynameid>
 		<rollovertextid>STR_TECH_ADVANCEDFORTIFICATIONS_LR</rollovertextid>
 		<icon>resources\tech\architect_marley.png</icon>
 		<status>UNOBTAINABLE</status>
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
 
 		<researchpoints>10.0000</researchpoints>
 		<cost resourcetype="Gold">1000</cost>
@@ -5114,13 +5257,13 @@
     </effects>
   </tech>
   <tech name="MCMT_AdvancedFortifications_II" mergeMode="add">
-    <flag>NeverAutoResearch</flag>
 		<displaynameid>STR_TECH_ADVANCEDFORTIFICATIONS_II_NAME</displaynameid>
 		<rollovertextid>STR_TECH_ADVANCEDFORTIFICATIONS_LR</rollovertextid>
 		<icon>resources\tech\architect_marley.png</icon>
 		<status>UNOBTAINABLE</status>
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
 
 		<researchpoints>10.0000</researchpoints>
 		<cost resourcetype="Gold">1250</cost>
@@ -5150,6 +5293,7 @@
 		<status>UNOBTAINABLE</status>
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
+    <flag>NeverAutoResearch</flag>
 
 		<researchpoints>10.0000</researchpoints>
 		<cost resourcetype="Gold">1500</cost>
@@ -6030,7 +6174,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6059,7 +6203,7 @@
 
       <effect type="TechStatus" status="obtainable" mergeMode="add">SpawnTacticsAtlantean</effect>
       <effect type="Data" amount="1.00" subtype="CommandAdd" tech="SpawnTacticsAtlantean" row="3" column="3" relativity="Assign">
-        <target type="ProtoUnit">Armory</target></effect>	
+        <target type="ProtoUnit">ArsenalDepot</target></effect>	
 		</effects>		
 	</tech>
   <tech name="DismountTacticsNorse" mergeMode="add">
@@ -6071,7 +6215,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6097,7 +6241,7 @@
 
       <effect type="TechStatus" status="obtainable" mergeMode="add">SpawnTacticsNorse</effect>
       <effect type="Data" amount="1.00" subtype="CommandAdd" tech="SpawnTacticsNorse" row="3" column="3" relativity="Assign">
-        <target type="ProtoUnit">AbstractArmory</target></effect>	
+        <target type="ProtoUnit">ArsenalDepot</target></effect>	
 		</effects>		
 	</tech>
   <tech name="DismountTacticsEgyptian" mergeMode="add">
@@ -6109,7 +6253,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6126,7 +6270,7 @@
 
       <effect type="TechStatus" status="obtainable" mergeMode="add">SpawnTacticsEgyptian</effect>
       <effect type="Data" amount="1.00" subtype="CommandAdd" tech="SpawnTacticsEgyptian" row="3" column="3" relativity="Assign">
-        <target type="ProtoUnit">Armory</target></effect>	
+        <target type="ProtoUnit">ArsenalDepot</target></effect>	
 		</effects>		
 	</tech>
   <tech name="DismountTacticsGreek" mergeMode="add">
@@ -6138,7 +6282,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6162,7 +6306,7 @@
 
       <effect type="TechStatus" status="obtainable" mergeMode="add">SpawnTacticsGreek</effect>
       <effect type="Data" amount="1.00" subtype="CommandAdd" tech="SpawnTacticsGreek" row="3" column="3" relativity="Assign">
-        <target type="ProtoUnit">Armory</target></effect>	
+        <target type="ProtoUnit">ArsenalDepot</target></effect>	
 		</effects>		
 	</tech>
   <tech name="DismountTacticsChinese" mergeMode="add">
@@ -6174,7 +6318,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6194,7 +6338,7 @@
 
       <effect type="TechStatus" status="obtainable" mergeMode="add">SpawnTacticsChinese</effect>
       <effect type="Data" amount="1.00" subtype="CommandAdd" tech="SpawnTacticsChinese" row="3" column="3" relativity="Assign">
-        <target type="ProtoUnit">Armory</target></effect>	
+        <target type="ProtoUnit">ArsenalDepot</target></effect>	
 		</effects>		
 	</tech>
   <tech name="DismountTacticsJapanese" mergeMode="add">
@@ -6206,7 +6350,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6237,7 +6381,7 @@
 
         <effect type="TechStatus" status="obtainable" mergeMode="add">SpawnTacticsJapanese</effect>
       <effect type="Data" amount="1.00" subtype="CommandAdd" tech="SpawnTacticsJapanese" row="3" column="3" relativity="Assign">
-        <target type="ProtoUnit">Armory</target></effect>	
+        <target type="ProtoUnit">ArsenalDepot</target></effect>	
 		</effects>		
 	</tech>
 
@@ -6251,7 +6395,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6279,7 +6423,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6312,7 +6456,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6346,7 +6490,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6378,7 +6522,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6414,7 +6558,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Food">225</cost>
@@ -6442,7 +6586,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Wood">150</cost>
@@ -6461,7 +6605,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Wood">150</cost>
@@ -6480,7 +6624,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Wood">150</cost>
@@ -6501,7 +6645,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Wood">150</cost>
@@ -6520,7 +6664,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Wood">150</cost>
@@ -6539,7 +6683,7 @@
 		<flag>CountsTowardMilitaryScore</flag>
 		<flag>MythTech</flag>
     <prereqs>
-			<typecount unit="TechBuilding" count="1.00" state="aliveState" operator="gte"></typecount>
+			<typecount unit="ArsenalDepot" count="1.00" state="aliveState" operator="gte"></typecount>
 		</prereqs>
 		<researchpoints>5.0000</researchpoints>
 		<cost resourcetype="Wood">150</cost>

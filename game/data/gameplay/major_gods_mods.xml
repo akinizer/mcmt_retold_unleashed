@@ -6,4 +6,12 @@
 			<unit count="1" delay="4.00" x="6.00" y="0.00" z="0.00" mergeMode="add">KataskoposPossessed</unit>
 		</startingunits>
     </civ>
+    <civ>
+        <name>Loki</name>
+        <bonusunitspawning>
+			<damagegoal name="LokiSpawn" rewardtracking="Single">
+				<excludefromreward>LogicalTypeExcludeFromLokiSpawn</excludefromreward>
+			</damagegoal>
+		</bonusunitspawning>
+    </civ>		
 </civsmods>
