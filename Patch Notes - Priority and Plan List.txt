@@ -45,6 +45,10 @@ special:
 - desolate tank: trail (drought), double projectile (vfx sand explosion)
 - obelisk: tesla obelisk upgrade, lightning attack
 - beast commander: uses animals as projectiles, companion
+- jet tengu / mecha tengu:
+    - land form: tengu, stone shading, anti unit laser, hover
+    - sky form: tengu, stone shading, caladria anims, anti air laser
+    
 
 landlord:
 - lordly tent
