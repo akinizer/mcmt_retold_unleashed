@@ -12827,6 +12827,7 @@
 		<train row="2" column="1">RiflemanSemiautogunner</train>
 		<train row="2" column="2">RiflemanAutogunner</train>
 		<train row="2" column="3">RiflemanSniper</train>
+		<train row="2" column="5">MechaTengu</train>
 
 		<tech row="1" column="0">ToolsOfTheTrade</tech>
 		<tech row="1" column="0">WarLoader</tech>
@@ -22920,6 +22921,8 @@
 		<impacttype>Armoured</impacttype>
 		<unitaitype>Civilian</unitaitype>
 		<movementtype>land</movementtype>
+		<flag>TieToWaterSurface</flag>
+
 		<turnrate>18.0000</turnrate>
 		<initialhitpoints>600.0000</initialhitpoints>
 		<maxhitpoints>600.0000</maxhitpoints>
@@ -23260,6 +23263,8 @@
 		<impacttype>Metal</impacttype>
 		<unitaitype>RangedCombative</unitaitype>
 		<movementtype>land</movementtype>
+		<flag>TieToWaterSurface</flag>
+
 		<turnrate>3.0000</turnrate>
 		<initialhitpoints>400.0000</initialhitpoints>
 		<maxhitpoints>400.0000</maxhitpoints>
@@ -23736,6 +23741,186 @@
 			<projectile>ProjectileBlowDart</projectile>
 			<maxheight>0</maxheight>
 			<perfectaccuracy>1</perfectaccuracy>
+		</protoaction>
+	</unit>
+	<unit name="MechaTengu">
+		<displaynameid>STR_UNIT_MECHATENGU_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_MECHATENGU_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_MECHATENGU_SR</shortrollovertextid>
+		<icon>resources\japanese\player_color\units\tengu_icon.png</icon>
+		<animfile>japanese\units\myth\tengu\tengu.xml</animfile>
+		<soundsetfile>shared\vo\cheat\ufo\ufo.xml</soundsetfile>
+		<obstructionradiusx>0.7400</obstructionradiusx>
+		<obstructionradiusz>0.7400</obstructionradiusz>
+		<impacttype>Armoured</impacttype>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>amphibious</movementtype>
+		<flag>TieToWaterSurface</flag>
+
+		<turnrate>18.0000</turnrate>
+		<initialhitpoints>600.0000</initialhitpoints>
+		<maxhitpoints>600.0000</maxhitpoints>
+		<trainpoints>20.0000</trainpoints>
+		<weightclass>6</weightclass>
+		<populationcount>2</populationcount>
+		<maxvelocity>4.3000</maxvelocity>
+		<los>16.0000</los>
+		<displayedrange>16.0000</displayedrange>
+		<bloodgroupoverride>noblood</bloodgroupoverride>
+		<cost resourcetype="Gold">180.0000</cost>
+		<armor type="Hack" value="0.3500"></armor>
+		<armor type="Pierce" value="0.5500"></armor>
+		<armor type="Crush" value="0.8000"></armor>
+		<unittype>LogicalTypeNeededForVictory</unittype>
+		<unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeLandMilitary</unittype>
+		<unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+		<unittype>LogicalTypeGarrisonInShips</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeVillagersAttack</unittype>
+		<unittype>LogicalTypeHandUnitsAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeMinimapFilterMilitary</unittype>
+		<unittype>LogicalTypeHealed</unittype>
+		<unittype>LogicalTypeHeroicMythUnit</unittype>
+		<unittype>MilitaryUnit</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>Unit</unittype>
+		<unittype>Ranged</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeConvertsHerds</unittype>
+		<unittype>LogicalTypeEarthquakeAttack</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeValidMeteorTarget</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeMythUnitNotTitan</unittype>
+		<unittype>LogicalTypeValidSpyTarget</unittype>
+		<unittype>LogicalTypeValidFrostTarget</unittype>
+		<unittype>LogicalTypeValidTraitorTarget</unittype>
+		<unittype>LogicalTypeValidShockwaveTarget</unittype>
+		<unittype>LogicalTypeValidBloodPactTarget</unittype>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>ObscuredByUnits</flag>
+		<flag>CommonCommands</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<flag>RangeIndicatorForAbilityCasting</flag>
+		<flag>DisplayRange</flag>
+		<flag>HasDefaultAttack</flag>
+
+		<initialshading type="stone" factor="1"></initialshading>
+		<tactics>mcmt_tengu_ranged_land.tactics</tactics>
+		<protoaction>
+			<name>RangedAttack</name>
+			<rof>2.000000</rof>
+			<damage type="Divine">5.000000</damage>
+			<maxrange>16.000000</maxrange>
+			<numberprojectiles>3</numberprojectiles>
+			<volleymode></volleymode>
+			<trackrating>99.000000</trackrating>
+			<maxheight>0</maxheight>
+			<perfectaccuracy>1</perfectaccuracy>
+
+			<projectile>ProjectilePriestPharaoh</projectile>
+			<impacteffect>effects\impacts\crush_medium</impacteffect>
+			<defaultattack>1</defaultattack>
+		</protoaction>
+		<protoaction>
+			<name>DelayedTransform</name>
+			<type>DelayedTransform</type>
+			<modifyprotoid>MechaTenguJet</modifyprotoid>
+			<modifyduration>2000</modifyduration>
+			<anim>Bored</anim>
+			<transformskipplacementpush>1</transformskipplacementpush>
+		</protoaction>
+	</unit>
+	<unit name="MechaTenguJet">
+		<displaynameid>STR_UNIT_MECHATENGU_JET_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_MECHATENGU_JET_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_MECHATENGU_SR</shortrollovertextid>
+		<icon>resources\japanese\player_color\units\tengu_icon.png</icon>
+		<animfile>japanese\units\myth\tengu\tengu.xml</animfile>
+		<soundsetfile>shared\vo\cheat\ufo\ufo.xml</soundsetfile>
+		<obstructionradiusx>0.7400</obstructionradiusx>
+		<obstructionradiusz>0.7400</obstructionradiusz>
+		<impacttype>Armoured</impacttype>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>air</movementtype>
+
+		<turnrate>18.0000</turnrate>
+		<initialhitpoints>600.0000</initialhitpoints>
+		<maxhitpoints>600.0000</maxhitpoints>
+		<trainpoints>20.0000</trainpoints>
+		<weightclass>6</weightclass>
+		<populationcount>2</populationcount>
+		<maxvelocity>5.8000</maxvelocity>
+		<los>16.0000</los>
+		<displayedrange>16.0000</displayedrange>
+		<bloodgroupoverride>noblood</bloodgroupoverride>
+		<cost resourcetype="Gold">180.0000</cost>
+		<armor type="Hack" value="0.3500"></armor>
+		<armor type="Pierce" value="0.5500"></armor>
+		<armor type="Crush" value="0.8000"></armor>
+		<unittype>LogicalTypeMinimapFilterEconomic</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeHealed</unittype>
+		<unittype>LogicalTypeArchaicMythUnit</unittype>
+		<unittype>Unit</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>CountsTowardEconomicScore</unittype>
+		<unittype>MythUnit</unittype>
+		<unittype>AbstractScout</unittype>
+		<unittype>AbstractFlyingUnit</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeMythUnitNotTitan</unittype>
+		<unittype>LogicalTypeValidSpyTarget</unittype>
+		<unittype>LogicalTypeValidTraitorTarget</unittype>
+		<unittype>LogicalTypeEasySelectAvoid</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeNotEconomicOrMilitaryUnit</unittype>
+		<unittype>LogicalTypeTrainableMythUnit</unittype>
+		<unittype>LogicalTypeValidBloodPactTarget</unittype>
+		<flag>FlyingUnit</flag>
+		<flag>NoTieToGround</flag>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>ExcludeFromIdleQuery</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<flag>GroupSelection</flag>
+		<flag>CorpseDecays</flag>
+		<flag>HasDefaultAttack</flag>
+
+		<initialshading type="stone" factor="1"></initialshading>
+		<tactics>mcmt_tengu_ranged_air.tactics</tactics>
+		<protoaction>
+			<name>RangedAttack</name>
+			<rof>2.000000</rof>
+			<damage type="Divine">10.000000</damage>
+			<maxrange>16.000000</maxrange>
+			<numberprojectiles>3</numberprojectiles>
+			<volleymode></volleymode>
+			<trackrating>99.000000</trackrating>
+			<maxheight>0</maxheight>
+			<perfectaccuracy>1</perfectaccuracy>
+
+			<projectile>ProjectilePriestPharaoh</projectile>
+			<impacteffect>effects\impacts\crush_medium</impacteffect>
+			<defaultattack>1</defaultattack>
+		</protoaction>
+		<protoaction>
+			<name>DelayedTransform</name>
+			<type>DelayedTransform</type>
+			<modifyprotoid>MechaTengu</modifyprotoid>
+			<modifyduration>2000</modifyduration>
+			<anim>Bored</anim>
+			<transformskipplacementpush>1</transformskipplacementpush>
 		</protoaction>
 	</unit>
 

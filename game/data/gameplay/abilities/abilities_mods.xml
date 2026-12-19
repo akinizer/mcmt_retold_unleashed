@@ -224,10 +224,16 @@
 	<Nereid>
 		<ability>AbilityFlyingShark<chargetimeasrof>1</chargetimeasrof></ability>
 	</Nereid>
-		<!--Atlantean Special Units-->
+		<!--Atlantean Special Units - WarArmory-->
 	<ArachneChaosDrone>
 		<ability>PassiveAmphibious<alwaysdisabledingrid>1</alwaysdisabledingrid></ability>
 	</ArachneChaosDrone>
+	<MechaTengu>
+		<ability>MCMT_AbstractUnitTransform<rof>5</rof><castonself>true</castonself><noautocast>true</noautocast></ability>
+	</MechaTengu>
+	<MechaTenguJet>
+		<ability>MCMT_AbstractUnitTransform<rof>5</rof><castonself>true</castonself><noautocast>true</noautocast></ability>
+	</MechaTenguJet>
 		<!--Greek Special Units -->
 	<Pegasus>
 		<ability>MCMT_Descend<rof>5</rof><castonself>true</castonself><noautocast>true</noautocast></ability>

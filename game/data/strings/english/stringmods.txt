@@ -360,6 +360,13 @@ ID = "STR_UNIT_HOVER_TANK_LR"   ;   Str = "Hover Tank is a floating artillery un
 ID = "STR_UNIT_HELEPOLIS_DEATH_TOWER_NAME"   ;   Str = "Death Tower"
 ID = "STR_UNIT_HELEPOLIS_DEATH_TOWER_VENERABLE_NAME"   ;   Str = "Venerable Death Tower"
 
+ID = "STR_UNIT_MECHATENGU_NAME"   ;   Str = "Mecha Tengu"
+ID = "STR_UNIT_MECHATENGU_SR"   ;   Str = "Transformatory Walker Unit"
+ID = "STR_UNIT_MECHATENGU_LR"   ;   Str = "Finest form of avian technology that meets with aesthetics of culture. The unit can swith between walker and jet forms. Walker form is armed with anti-ground hunter blasters"
+
+ID = "STR_UNIT_MECHATENGU_JET_NAME"   ;   Str = "Mecha Tengu (Jet Form)"
+ID = "STR_UNIT_MECHATENGU_JET_LR"   ;   Str = "Finest form of avian technology that meets with aesthetics of culture. The unit can swith between walker and jet forms. Jet form is armed with anti-air hunter blasters"
+
 ID = "STR_UNIT_RIFLEMAN_AUTOGUNNER_NAME" ; Str = "Autogunner Rifleman"
 ID = "STR_UNIT_RIFLEMAN_AUTOGUNNER_LR" ; Str = "Heavy automatic infantry armed with a rapid-fire rotary cannon that unleashes a relentless stream of rounds."
 ID = "STR_UNIT_RIFLEMAN_AUTOGUNNER_SR" ; Str = "Rapid-fire rotary infantry."

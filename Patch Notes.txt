@@ -341,6 +341,12 @@
             - DeathTower:
                 - RangedAttack: semi-auto ProjectileBallistaShot, ProjectilePharaohPrisest (SchematicsOfAdeptusMechanikus), anit-unit
                 - BeamAttack (SchematicsOfAdeptusMechanikus) : tesla electric charge release, ProjectileLightning
+            - MechaTengu:                
+                - transformatory unit, hover, volley
+                - anti-ground
+                - MechaTenguAir:
+                    - fast aerial unit, volley
+                    - anti-air
         - Rifleman Infantries:
             - RiflemanAutoGunner: medium range, high rof, strong against humans, effective against tougher units, based on gattling logic
             - RiflemanSemiAutogunner: medium-long range, high rof, strong against humans, based on assault rifle logic
@@ -348,6 +354,7 @@
             - RiflemanSniper: long range, low rof, strong against humans
 - FutureTech Special Techs:  
         - SchematicsOfAdeptusMechanikus:
+            - MineralLoader: amphibious
             - HoverTank: speed+, amphibious, reflect
             - DeathTower: Projectiile upgrade, amphibious, RangedAttack rof+
             - Venerable Rank for both units 

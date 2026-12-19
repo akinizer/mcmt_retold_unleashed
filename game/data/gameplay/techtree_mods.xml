@@ -3117,6 +3117,10 @@
           <target type="ProtoUnit">HoverTank</target></effect>
         <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
           <target type="ProtoUnit">DeathTower</target></effect>
+        <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+          <target type="ProtoUnit">MechaTengu</target></effect>
+        <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+          <target type="ProtoUnit">MechaTenguJet</target></effect>
 
         <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
           <target type="ProtoUnit">RiflemanMinigunner</target></effect>
@@ -3146,6 +3150,8 @@
 				  <target type="ProtoUnit">DeathTower</target></effect>
         <effect type="Data" subtype="MovementType" movementtype="Amphibious" amount="1.00" relativity="Absolute">
 				  <target type="ProtoUnit">HoverTank</target></effect>
+        <effect type="Data" subtype="MovementType" movementtype="Amphibious" amount="1.00" relativity="Absolute">
+				  <target type="ProtoUnit">MineralLoader</target></effect>
 
         <effect type="Data" action="RangedAttack" amount="1.0" subtype="Projectile" unittype="ProjectilePriestPharaoh" relativity="Assign">
           <target type="ProtoUnit">DeathTower</target></effect>        
