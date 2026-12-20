@@ -4471,6 +4471,7 @@
 			<effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute"><target type="ProtoUnit">FenrisulfrAwakened</target></effect>			
 			<effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute"><target type="ProtoUnit">MCMT_LivingPoseidonStatue</target></effect>			
 			<effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute"><target type="ProtoUnit">MCMT_LivingZeusStatue</target></effect>			
+			<effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute"><target type="ProtoUnit">MCMT_LivingAnubisStatue</target></effect>			
 		
       <effect type="Data" amount="1.00" subtype="CommandAdd" proto="ThorDescended" row="0" column="0" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
       <effect type="Data" amount="1.00" subtype="CommandAdd" proto="VolstaggAwakened" row="0" column="1" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
@@ -4478,6 +4479,7 @@
       <effect type="Data" amount="1.00" subtype="CommandAdd" proto="FenrisulfrAwakened" row="0" column="3" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
       <effect type="Data" amount="1.00" subtype="CommandAdd" proto="MCMT_LivingPoseidonStatue" row="0" column="4" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
       <effect type="Data" amount="1.00" subtype="CommandAdd" proto="MCMT_LivingZeusStatue" row="0" column="5" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
+      <effect type="Data" amount="1.00" subtype="CommandAdd" proto="MCMT_LivingAnubisStatue" row="1" column="5" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
       
       <effect type="TechStatus" status="obtainable">TempleOfPrimordials_ActivateTech_Return</effect>
       <effect type="Data" amount="1.00" subtype="CommandAdd" tech="TempleOfPrimordials_ActivateTech_Return" row="3" column="5" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
@@ -4593,6 +4595,7 @@
       <effect type="Data" amount="1.00" subtype="CommandRemove" proto="FenrisulfrAwakened" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
       <effect type="Data" amount="1.00" subtype="CommandRemove" proto="MCMT_LivingPoseidonStatue" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
       <effect type="Data" amount="1.00" subtype="CommandRemove" proto="MCMT_LivingZeusStatue" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
+      <effect type="Data" amount="1.00" subtype="CommandRemove" proto="MCMT_LivingAnubisStatue" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
       
       <effect type="Data" amount="1.00" subtype="CommandRemove" proto="Grootia" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>
       <effect type="Data" amount="1.00" subtype="CommandRemove" proto="Earthshaker" relativity="Assign"><target type="ProtoUnit">TempleOfPrimordials</target></effect>

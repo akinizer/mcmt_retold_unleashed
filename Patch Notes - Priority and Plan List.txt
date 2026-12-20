@@ -1,11 +1,67 @@
 ==============================================================================
 ==================== PRIORITY-PLANS ==========================================
 ==============================================================================
-building:
-- socket, armory model
-- gather gold
-- gather fish
+special:
+- ballista: ice lance switch mode
+- graviton tank: green laser (huan zhaowu ability), anti-building (crush divine), anti-armor (lure)
+- desolate tank: trail (drought), double projectile (vfx sand explosion)
+- obelisk: tesla obelisk upgrade, lightning attack
+- beast commander: 
+    - default: rangedattack arrow
+    - hawk strike: projectile, hawk walk anim
+    - beast charge: rhino model, taowu charge ability
+    - release crow: release lantern ability, odin raven model
+    - chargedspawn: wolf, lifespawn, vfxbleed, lifesteal
+    - dependant 
+        - bear: taunt, handattack aoe
 
+norse new civ hero:
+- storm thane: einheri model, vfx thundercharge glow, visualscale+
+    - horn ability: summon heroes of ragnarok
+    - axe throw: statmodify speed 1.10
+    - dash attack: onhiteffect spawn lightningstrike
+    - chargedmodify: kill increase rof
+    - gravitational field: spawn rof container 1.80, vfx solar shield
+    - build: thane's weaponry: pick abilities, research upgrades, build limit 1
+    
+
+- Deadeye Frostbane / Cryocommando
+    - hero quimichin / draugr
+    - sniper: anti-unit, default attack
+        - bonusdamage vs humansoldier
+
+    - freeze laser: building, unit, chargeaction
+        - bonusdamage vs mythunit,ship,building siege
+        - onhiteffect: banish mythunitnottitan
+        - onhiteffect: banish siegeweapon
+        - onhiteffect: convert snowman humansoldier,villagernothero
+    - nitrogenic grenade: unit, auxchargeaction
+        - areadamage
+        - onhiteffect: freeze, crusharmor-, dot, rof-
+    - vehicle hunt: vehicle, chargeaction
+        - onhiteffect: convert, siege weapon
+    - areaslow: unit
+        - vfx frost giant mist glow
+
+=== FACTION HEROES    
+japanese: oda nobunaga (harumoto, clan member), miyamoto musashi (kagemasa), drunkenfist (mummy walk anim, old man model, staff weapon, shinobi fist stun, punt aoe, arkantos shout taunt, high hack armor, medium pierce armor, low hp, dashattack caladria walk anim)
+
+
+landlord:
+- lordly tent
+    - tech trees: raider frenzy, wall, balanced
+        - frenzy: remove other techs, add tier I frenzy techs -> speed, rof, leech, kill bonus mobility
+        - tier I: remove other techs, add tier II frenzy techs 
+        - tier II: remove other techs, add tier III frenzy techs 
+
+        - wall: remove other techs, add tier I wall techs -> armor, debuff, recovery, shield boost
+        - tier I: remove other techs, add tier II wall techs 
+        - tier II: remove other techs, add tier III wall techs 
+
+        - balanced: remove other techs, add tier I balanced techs -> damage, armor, hp, inverse-damage 
+        - tier I: remove other techs, add tier II balanced techs -> build techs
+        - tier II: remove other techs, add tier III balanced techs 
+        
 terrain creep trail
 - add creep to major gods
 - assign creep to protounit i.e building or trail
@@ -38,69 +94,12 @@ terrain creep trail
     <flag>PlaceAnywhere</flag>
 </unit>
 
-
-special:
-- ballista: ice lance switch mode
-- graviton tank: green laser (huan zhaowu ability), anti-building (crush divine), anti-armor (lure)
-- desolate tank: trail (drought), double projectile (vfx sand explosion)
-- obelisk: tesla obelisk upgrade, lightning attack
-- beast commander: uses animals as projectiles, companion
-- jet tengu / mecha tengu:
-    - land form: tengu, stone shading, anti unit laser, hover
-    - sky form: tengu, stone shading, caladria anims, anti air laser
-    
-
-landlord:
-- lordly tent
-    - tech trees: raider frenzy, wall, balanced
-        - frenzy: remove other techs, add tier I frenzy techs -> speed, rof, leech, kill bonus mobility
-        - tier I: remove other techs, add tier II frenzy techs 
-        - tier II: remove other techs, add tier III frenzy techs 
-
-        - wall: remove other techs, add tier I wall techs -> armor, debuff, recovery, shield boost
-        - tier I: remove other techs, add tier II wall techs 
-        - tier II: remove other techs, add tier III wall techs 
-
-        - balanced: remove other techs, add tier I balanced techs -> damage, armor, hp, inverse-damage 
-        - tier I: remove other techs, add tier II balanced techs -> build techs
-        - tier II: remove other techs, add tier III balanced techs 
-
-norse new civ hero:
-- storm thane: einheri model, vfx thundercharge glow, visualscale+
-    - horn ability: summon heroes of ragnarok
-    - axe throw: statmodify speed 1.10
-    - dash attack: onhiteffect spawn lightningstrike
-    - chargedmodify: kill increase rof
-    - gravitational field: spawn rof container 1.80, vfx solar shield
-    - build: thane's weaponry: pick abilities, research upgrades, build limit 1
-
-- Deadeye Frostbane / Cryocommando
-    - hero quimichin / draugr
-    - sniper: anti-unit, default attack
-        - bonusdamage vs humansoldier
-
-    - freeze laser: building, unit, chargeaction
-        - bonusdamage vs mythunit,ship,building siege
-        - onhiteffect: banish mythunitnottitan
-        - onhiteffect: banish siegeweapon
-        - onhiteffect: convert snowman humansoldier,villagernothero
-    - nitrogenic grenade: unit, auxchargeaction
-        - areadamage
-        - onhiteffect: freeze, crusharmor-, dot, rof-
-    - vehicle hunt: vehicle, chargeaction
-        - onhiteffect: convert, siege weapon
-    - areaslow: unit
-        - vfx frost giant mist glow
-
 === MAGE TOWER
 headmaster: barrier, reflect ranged, anti-unit attack, anti-armor attack, phoenix projectile onhiteffect firestorm
 circe: transmogrification abilities, crow form, cat form
 caladria: avian abilities, spawn sand tornado, chargedspawn scythian witch harpy
 lampades: plant abilities, summon carnivora, ondeath spawn mother carnivora
 servant: aquatic abilities, water projectile onhitefect tlalocan pilalr blast
-
-=== FACTION HEROES    
-japanese: oda nobunaga (harumoto, clan member), miyamoto musashi (kagemasa), drunkenfist (mummy walk anim, old man model, staff weapon, shinobi fist stun, punt aoe, arkantos shout taunt, high hack armor, medium pierce armor, low hp, dashattack caladria walk anim)
 
 === SPECIAL UNITS
 saboteur: disguise as tree / stealth, onigami self-sacrifice attack, infantrylineupgrade
@@ -110,9 +109,6 @@ kickball: ball model, default taowu charge
 laserbear: chainattack, handattack (laser bear attack a), rangedattack (laser bear attack b)
 nessy: scylla, 1 head model, shading bronze, laser breath, godzilla dive attack, idle armor
 shepherdsdog: bonusdamage vs hunted, aoe gather rate+ herdable
-
-templeofprimordials
-    avatar of anubis: theris, osiris lightningattack / hover / onhiteffect explosion
 
 === WEAPON MODELS
 Nereid + Staff

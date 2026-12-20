@@ -140,6 +140,10 @@ ID = "STR_UNIT_AVATAR_OF_ZEUS_NAME"   ;   Str = "Zeus (Avatar)"
 ID = "STR_UNIT_AVATAR_OF_ZEUS_SR"   ;   Str = "Lord of Lightning"
 ID = "STR_UNIT_AVATAR_OF_ZEUS_LR"   ;   Str = "Ruler of Olympians has come to put a stop to childish attempts of Poseidon!"
 
+ID = "STR_UNIT_AVATAR_OF_ANUBIS_NAME"   ;   Str = "Anubis (Avatar)"
+ID = "STR_UNIT_AVATAR_OF_ANUBIS_SR"   ;   Str = "Lord of Underworld"
+ID = "STR_UNIT_AVATAR_OF_ANUBIS_LR"   ;   Str = "Ruler of Underworld has come to end whoever interrupts his eternal slumber!"
+
 ID = "STR_UNIT_VOLSTAGGAWAKENED_NAME"   ;   Str = "Volstagg (Jötnar)"
 ID = "STR_UNIT_VOLSTAGGAWAKENED_LR"   ;   Str = "King of Jötunnheim"
 

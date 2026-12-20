@@ -22259,6 +22259,89 @@
 			<modelattachment>vfx\glow\hero_glow_ring_extra_large.xml</modelattachment>
 		</protoaction>
 	</unit>
+
+	<unit name="MCMT_LivingAnubisStatue">
+		<displaynameid>STR_UNIT_AVATAR_OF_ANUBIS_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_AVATAR_OF_ANUBIS_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_AVATAR_OF_ANUBIS_SR</shortrollovertextid>
+		<icon>resources\spc\player_color\units\guardian_icon.png</icon>
+		<animfile>mcmt\units\divine\gods\statue_of_anubis.xml</animfile>
+		<soundsetfile>egyptian\vo\anubite\anubite.xml</soundsetfile>
+		<obstructionradiusx>1.4900</obstructionradiusx>
+		<obstructionradiusz>1.4900</obstructionradiusz>
+		<impacttype>Stone</impacttype>
+		<unitaitype>HandCombative</unitaitype>
+		<autoattackrange>16.0000</autoattackrange>
+		<movementtype>land</movementtype>
+		<turnrate>18.0000</turnrate>
+		<trainpoints>20.0000</trainpoints>
+		<buildlimit>1</buildlimit>
+
+		<initialhitpoints>20000.0000</initialhitpoints>
+		<maxhitpoints>20000.0000</maxhitpoints>
+		<weightclass>13</weightclass>
+		<maxvelocity>4.0000</maxvelocity>
+		<rechargetime>15.0000</rechargetime>
+		<los>12.0000</los>
+		<bloodgroupoverride>noblood</bloodgroupoverride>
+		<armor type="Hack" value="0.9500"></armor>
+		<armor type="Pierce" value="0.9500"></armor>
+		<armor type="Crush" value="0.9500"></armor>
+		<unittype>LogicalTypeNeededForVictory</unittype>
+		<unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeLandMilitary</unittype>
+		<unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+		<unittype>LogicalTypeGarrisonInShips</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeVillagersAttack</unittype>
+		<unittype>LogicalTypeHandUnitsAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeMinimapFilterMilitary</unittype>
+		<unittype>MilitaryUnit</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>Unit</unittype>
+		<unittype>AbstractTitan</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeConvertsHerds</unittype>
+		<unittype>LogicalTypeEarthquakeAttack</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeValidMeteorTarget</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeValidFrostTarget</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>LogicalTypeDivineImmunity</unittype>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>ObscuredByUnits</flag>
+		<flag>RotateInPlace</flag>
+		<flag>NotDeleteable</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<tactics>mcmt_anubis.tactics</tactics>
+		<protoaction>
+			<name>HandAttack</name>
+			<rof>1.500000</rof>
+			<damage type="Hack">700.000000</damage>
+			<damage type="Crush">100.000000</damage>
+			<damagearea>4.000000</damagearea>
+			<damageflags>Nature|Enemy</damageflags>
+			<damagebonus type="MythUnit">5.000000</damagebonus>
+			<maxrange>1.000000</maxrange>
+		</protoaction>
+		<protoaction>
+			<name>ChargedHandAttack</name>
+			<rof>2.000000</rof>
+			<damage type="Hack">1.000000</damage>
+			<damage type="Crush">1.000000</damage>
+			<damagearea>14.000000</damagearea>
+			<damageflags>Nature|Enemy</damageflags>
+			<maxrange>14.000000</maxrange>
+			<onhiteffect type="Spawn" proto="Anubite" amount="1"></onhiteffect>
+		</protoaction>
+	</unit>
 	<!-- E.A.P Special Units -->
 		<unit name="SonicDisruptorArray">
 		<displaynameid>STR_BLD_SONICDISRUPTORARRAY_NAME</displaynameid>

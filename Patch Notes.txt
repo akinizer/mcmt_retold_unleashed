@@ -932,6 +932,10 @@
             - Charged Ability: Maelstrom
         - StatueOfZeus / Avatar of Zeus: golden shading, boltstrike on handattack
             - Charged Ability: Lightning Strike
+        - StatueOfAnubis / Avatar of Anubis:
+            - bonus damage vs mythunit
+            - chargedhandattack spawns lightning bolts and anubites onhit
+            - weapon model: anubite scythe
 
     - S.V.A
         - units+
