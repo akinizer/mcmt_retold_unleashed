@@ -37,7 +37,7 @@ norse new civ hero:
         - onhiteffect: convert snowman humansoldier,villagernothero
     - nitrogenic grenade: unit, auxchargeaction
         - areadamage
-        - onhiteffect: freeze, crusharmor-, dot, rof-
+        - onhiteffect: freeze, crusharmor-, dot, rof- 
     - vehicle hunt: vehicle, chargeaction
         - onhiteffect: convert, siege weapon
     - areaslow: unit
