@@ -1,0 +1,30 @@
+<tactics>
+	<action>
+		<name stringid="STR_ACTION_GRAVITATIONALPULL">GravitationalPull</name>
+		<type>ChainAttack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>Charging</anim>
+		<accuracy>1.0</accuracy>
+		<impacteffect>effects\impacts\pierce</impacteffect>
+		<rate type="Ship">1.0</rate>
+		<rate type="AbstractSiegeWeapon">1.0</rate>
+		<rate type="AbstractConstruct">1.0</rate>
+	</action>
+	<action>
+		<name stringid="STR_ACTION_MAGNETICBEAM">MagneticBeam</name>
+		<type>ChainAttack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>Charging</anim>
+		<accuracy>1.0</accuracy>
+		<impacteffect>effects\impacts\pierce</impacteffect>
+		<rate type="Building">1.0</rate>
+		<rate type="AbstractFlyingUnit">1.0</rate>
+	</action>
+	<tactic>Default
+		<action priority="100">MagneticBeam</action>
+		<action priority="90">GravitationalPull</action>
+		<attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><attackmovetype>AbstractWall</attackmovetype>
+	</tactic>
+</tactics>

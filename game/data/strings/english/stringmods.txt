@@ -361,6 +361,10 @@ ID = "STR_UNIT_HOVER_TANK_VENERABLE_NAME"   ;   Str = "Venerable Hover Tank"
 ID = "STR_UNIT_HOVER_TANK_SR"   ;   Str = "Floating Artillery Unit"
 ID = "STR_UNIT_HOVER_TANK_LR"   ;   Str = "Hover Tank is a floating artillery unit that can be effective against armored units and structures. The unit can transverse both land and seas as a result of Oceanos' Tide Blessing applied on Automaton Propulsion Engines by Prof. Daedalus"
 
+ID = "STR_UNIT_GRAVITON_TANK_NAME"   ;   Str = "Graviton Tank"
+ID = "STR_UNIT_GRAVITON_TANK_SR"   ;   Str = "Magnetic Hover Unit"
+ID = "STR_UNIT_GRAVITON_TANK_LR"   ;   Str = "Graviton Tank is a finest craftmanship in the hands of Automaton Prof. Daedalus and artisans from Magnesia with applications of Automaton Propulsion Engines"
+
 ID = "STR_UNIT_HELEPOLIS_DEATH_TOWER_NAME"   ;   Str = "Death Tower"
 ID = "STR_UNIT_HELEPOLIS_DEATH_TOWER_VENERABLE_NAME"   ;   Str = "Venerable Death Tower"
 
@@ -1673,6 +1677,9 @@ ID = "STR_ACTION_HUNTER_SEEKER_MISSILES_BARRAGE"   ;   Str = "Hunter-seeker Barr
 ID = "STR_ACTION_CRYOFREEZE_BEAM"   ;   Str = "Cryofreeze Beam"
 ID = "STR_ABILITY_HUNTERSEEKER_BARRAGE"   ;   Str = "Hunter-seeker Barrage"
 ID = "STR_ABILITY_HUNTERSEEKER_BARRAGE_LR"   ;   Str = "This unit launches a volley of missiles"
+
+ID = "STR_ACTION_GRAVITATIONALPULL"   ;   Str = "Gravitational Pull"
+ID = "STR_ACTION_MAGNETICBEAM"   ;   Str = "Magnetic Beam"
 
 ID = "STR_ACTION_DEMOLITION_ATTACK"   ;   Str = "Demolition Attack"
 ID = "STR_ACTION_DEFLECT_ATTACK"   ;   Str = "Deflect Attack"

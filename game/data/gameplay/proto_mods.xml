@@ -12830,6 +12830,7 @@
 		<tech row="1" column="5">SchematicsOfAdeptusMechanikus</tech>
 		<train row="2" column="0">MechaTengu</train>
 		<train row="2" column="1">CryoStrikerXVI_Chopper</train>
+		<train row="2" column="3">GravitonTank</train>
 
 		<train row="3" column="0">RiflemanMinigunner</train>
 		<train row="3" column="1">RiflemanSemiautogunner</train>
@@ -23416,6 +23417,101 @@
 			<maxrange>22.000000</maxrange>
 			<projectile>ProjectileIcarusBomb</projectile>
 			<impacteffect>effects\impacts\fireball</impacteffect>
+		</protoaction>
+	</unit>
+	<unit name="GravitonTank">
+		<displaynameid>STR_UNIT_GRAVITON_TANK_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_GRAVITON_TANK_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_GRAVITON_TANK_SR</shortrollovertextid>
+		
+		<icon>resources\atlantean\player_color\units\fire_siphon_icon.png</icon>
+		<animfile>mcmt\units\futuretech\graviton_tank.xml</animfile>
+		<soundsetfile>atlantean\vo\fire_siphon\fire_siphon.xml</soundsetfile>
+		<obstructionradiusx>1.4900</obstructionradiusx>
+		<obstructionradiusz>1.4900</obstructionradiusz>
+		<selectionradiusx>2.2500</selectionradiusx>
+		<selectionradiusz>2.2500</selectionradiusz>
+		<impacttype>Metal</impacttype>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>land</movementtype>
+		<flag>TieToWaterSurface</flag>
+
+		<turnrate>3.0000</turnrate>
+		<initialhitpoints>400.0000</initialhitpoints>
+		<maxhitpoints>400.0000</maxhitpoints>
+		<trainpoints>19.0000</trainpoints>
+		<weightclass>8</weightclass>
+		<populationcount>5</populationcount>
+		<maxvelocity>2.9000</maxvelocity>
+		<los>22.0000</los>
+		<bloodgroupoverride>noblood</bloodgroupoverride>
+		<cost resourcetype="Gold">425.0000</cost>
+		<cost resourcetype="Favor">5.0000</cost>
+		<armor type="Hack" value="0.2500"></armor>
+		<armor type="Pierce" value="0.7000"></armor>
+		<armor type="Crush" value="0.8500"></armor>
+		<unittype>LogicalTypeNeededForVictory</unittype>
+		<unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeLandMilitary</unittype>
+		<unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+		<unittype>LogicalTypeGarrisonInShips</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeVillagersAttack</unittype>
+		<unittype>LogicalTypeHandUnitsAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeMinimapFilterMilitary</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>LogicalTypeAutoAttackFocusBuildings</unittype>
+		<unittype>Ranged</unittype>
+		<unittype>Unit</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>MilitaryUnit</unittype>
+		<unittype>AbstractSiegeWeapon</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeConvertsHerds</unittype>
+		<unittype>LogicalTypeEarthquakeAttack</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeValidMeteorTarget</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeValidFrostTarget</unittype>
+		<unittype>LogicalTypeValidTraitorTarget</unittype>
+		<unittype>LogicalTypeValidSpyTarget</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeHealed</unittype>
+		<unittype>LogicalTypeValidShockwaveTarget</unittype>
+		<unittype>LogicalTypeValidBloodPactTarget</unittype>
+		<flag>OrientUnitWithGround</flag>
+		<flag>RotateInPlace</flag>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>ObscuredByUnits</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>ConstrainOrientation</flag>
+		<flag>DisplayMinimumRange</flag>
+		<flag>DisplayRange</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<flag>HasDefaultAttack</flag>
+		<initialshading type="bronze" factor="1"></initialshading>
+		<tactics>mcmt_graviton_tank.tactics</tactics>
+		<protoaction>
+			<name>GravitationalPull</name>
+			<rof>0.800000</rof>
+			<maxrange>28.000000</maxrange>
+			<projectile>ProjectileChanequeLazer</projectile>
+			<onhiteffect type="Pull" targetunittype="Ship" radius="5.00000"></onhiteffect>
+			<onhiteffect type="Pull" targetunittype="AbstractSiegeWeapon" radius="5.00000"></onhiteffect>
+			<onhiteffect type="Pull" targetunittype="AbstractConstruct" radius="5.00000"></onhiteffect>			
+		</protoaction>
+		<protoaction>
+			<name>MagneticBeam</name>
+			<rof>1.000000</rof>
+			<damage type="Divine">1.00000</damage>
+			<damagebonus type="AbstractFlyingUnit">9.9000</damagebonus>
+			<maxrange>28.000000</maxrange>
+			<projectile>ProjectileUFOLazer</projectile>
+			<defaultattack>1</defaultattack>
 		</protoaction>
 	</unit>
 	<unit name="DeathTower">

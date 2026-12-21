@@ -338,6 +338,9 @@
                 - RangedAttack: gattling attack
                 - DefensiveTurret: dependant, anti-unit, effective vs MythUnits 
             - HoverTank: hovering land unit, slow, anti-armor
+            - GravitonTank: hovering land unit, slow, anti-siege
+                - GravitationalPull: onhiteffect pull Ship, AbstractSiegeWeapon, AbstractConstruct
+                - MagneticBeam: strong vs Building, instakill AbstractFlyingUnit
             - DeathTower:
                 - RangedAttack: semi-auto ProjectileBallistaShot, ProjectilePharaohPrisest (SchematicsOfAdeptusMechanikus), anit-unit
                 - BeamAttack (SchematicsOfAdeptusMechanikus) : tesla electric charge release, ProjectileLightning
