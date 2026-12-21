@@ -1,0 +1,30 @@
+<tactics>
+	<action>
+		<name stringid="STR_ACTION_HUNTER_SEEKER_MISSILES">HunterSeekerMissiles</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>ChargedRangedAttack</anim>
+		<accuracy>0.8</accuracy>
+		<maxspread>5.0</maxspread>
+		<spreadfactor>0.25</spreadfactor>
+		<trackrating>1.0</trackrating>
+		<impacteffect>effects\impacts\pierce</impacteffect>
+		<rate type="AbstractFlyingUnit">1.0</rate>
+	</action>
+	<action>
+		<name stringid="STR_ACTION_HUNTER_SEEKER_MISSILES_BARRAGE">HunterSeekerMissilesBarrage</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>ChargedRangedAttack</anim>
+		<accuracy>1.0</accuracy>
+		<maxspread>5.0</maxspread>
+		<spreadfactor>0.25</spreadfactor>
+		<trackrating>99.0</trackrating>
+		<chargeaction>1</chargeaction>
+		<impacteffect>effects\impacts\pierce</impacteffect>
+		<rate type="AbstractFlyingUnit">1.0</rate>
+	</action>
+	<tactic>Default<action priority="100">HunterSeekerMissilesBarrage</action><action priority="90">HunterSeekerMissiles</action><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><attackmovetype>AbstractWall</attackmovetype></tactic>
+</tactics>

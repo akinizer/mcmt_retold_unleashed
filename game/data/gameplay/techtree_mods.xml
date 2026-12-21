@@ -3121,6 +3121,10 @@
           <target type="ProtoUnit">MechaTengu</target></effect>
         <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
           <target type="ProtoUnit">MechaTenguJet</target></effect>
+        <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+          <target type="ProtoUnit">CryoStrikerXVI</target></effect>
+        <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+          <target type="ProtoUnit">CryoStrikerXVI_Chopper</target></effect>
 
         <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
           <target type="ProtoUnit">RiflemanMinigunner</target></effect>

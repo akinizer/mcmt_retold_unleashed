@@ -12819,20 +12819,23 @@
 		<unittype>LogicalTypeBuildingThatConvertsConvertibles</unittype>
 		
 		<train row="0" column="0">MineralLoader</train>
-		<train row="0" column="1">ArachneChaosDrone</train>
-		<train row="0" column="2">ArachneSupressorDrone</train>
-		<train row="0" column="4">DeathTower</train>
-		<train row="0" column="5">HoverTank</train>
-		<train row="2" column="0">RiflemanMinigunner</train>
-		<train row="2" column="1">RiflemanSemiautogunner</train>
-		<train row="2" column="2">RiflemanAutogunner</train>
-		<train row="2" column="3">RiflemanSniper</train>
-		<train row="2" column="5">MechaTengu</train>
+		<tech row="0" column="5">ToolsOfTheTrade</tech>
+		<tech row="0" column="5">WarLoader</tech>
+		<tech row="0" column="5">WarLoaderII</tech>
 
-		<tech row="1" column="0">ToolsOfTheTrade</tech>
-		<tech row="1" column="0">WarLoader</tech>
-		<tech row="1" column="0">WarLoaderII</tech>
-		<tech row="1" column="4">SchematicsOfAdeptusMechanikus</tech>
+		<train row="1" column="0">ArachneChaosDrone</train>
+		<train row="1" column="1">ArachneSupressorDrone</train>		
+		<train row="1" column="2">DeathTower</train>
+		<train row="1" column="3">HoverTank</train>
+		<tech row="1" column="5">SchematicsOfAdeptusMechanikus</tech>
+		<train row="2" column="0">MechaTengu</train>
+		<train row="2" column="1">CryoStrikerXVI_Chopper</train>
+
+		<train row="3" column="0">RiflemanMinigunner</train>
+		<train row="3" column="1">RiflemanSemiautogunner</train>
+		<train row="3" column="2">RiflemanAutogunner</train>
+		<train row="3" column="3">RiflemanSniper</train>		
+		
 		<flag>CollidesWithProjectiles</flag>
 		<flag>Immoveable</flag>
 		<flag>ObscuresUnits</flag>
@@ -12848,7 +12851,6 @@
 		<command row="1" column="1">CancelBuilding</command>
 		<command row="3" column="0">SetGatherPoint</command>
 		<command row="3" column="1">Eject</command>
-		<command row="3" column="5">Delete</command>
 	</unit>
 
 	<unit name="DeepStrikePod">
@@ -23865,7 +23867,6 @@
 		<unittype>LogicalTypeRangedUnitsAttack</unittype>
 		<unittype>LogicalTypeMinimapFilterMilitary</unittype>
 		<unittype>LogicalTypeHealed</unittype>
-		<unittype>LogicalTypeHeroicMythUnit</unittype>
 		<unittype>MilitaryUnit</unittype>
 		<unittype>UnitClass</unittype>
 		<unittype>Unit</unittype>
@@ -23878,7 +23879,6 @@
 		<unittype>LogicalTypeValidMeteorTarget</unittype>
 		<unittype>LogicalTypeValidTornadoAttack</unittype>
 		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
-		<unittype>LogicalTypeMythUnitNotTitan</unittype>
 		<unittype>LogicalTypeValidSpyTarget</unittype>
 		<unittype>LogicalTypeValidFrostTarget</unittype>
 		<unittype>LogicalTypeValidTraitorTarget</unittype>
@@ -23910,7 +23910,7 @@
 			<perfectaccuracy>1</perfectaccuracy>
 
 			<projectile>ProjectilePriestPharaoh</projectile>
-			<impacteffect>effects\impacts\crush_medium</impacteffect>
+			<impacteffect>effects\impacts\onmyoji</impacteffect>
 			<defaultattack>1</defaultattack>
 		</protoaction>
 		<protoaction>
@@ -23954,22 +23954,16 @@
 		<unittype>LogicalTypeRangedUnitsAttack</unittype>
 		<unittype>LogicalTypeValidBoltTarget</unittype>
 		<unittype>LogicalTypeHealed</unittype>
-		<unittype>LogicalTypeArchaicMythUnit</unittype>
 		<unittype>Unit</unittype>
 		<unittype>UnitClass</unittype>
-		<unittype>CountsTowardEconomicScore</unittype>
-		<unittype>MythUnit</unittype>
-		<unittype>AbstractScout</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
 		<unittype>AbstractFlyingUnit</unittype>
 		<unittype>LogicalTypeAffectedByRestoration</unittype>
 		<unittype>LogicalTypeValidTornadoAttack</unittype>
-		<unittype>LogicalTypeMythUnitNotTitan</unittype>
 		<unittype>LogicalTypeValidSpyTarget</unittype>
 		<unittype>LogicalTypeValidTraitorTarget</unittype>
 		<unittype>LogicalTypeEasySelectAvoid</unittype>
 		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
-		<unittype>LogicalTypeNotEconomicOrMilitaryUnit</unittype>
-		<unittype>LogicalTypeTrainableMythUnit</unittype>
 		<unittype>LogicalTypeValidBloodPactTarget</unittype>
 		<flag>FlyingUnit</flag>
 		<flag>NoTieToGround</flag>
@@ -23994,13 +23988,225 @@
 			<perfectaccuracy>1</perfectaccuracy>
 
 			<projectile>ProjectilePriestPharaoh</projectile>
-			<impacteffect>effects\impacts\crush_medium</impacteffect>
+			<impacteffect>effects\impacts\onmyoji</impacteffect>
 			<defaultattack>1</defaultattack>
 		</protoaction>
 		<protoaction>
 			<name>DelayedTransform</name>
 			<type>DelayedTransform</type>
 			<modifyprotoid>MechaTengu</modifyprotoid>
+			<modifyduration>2000</modifyduration>
+			<anim>Bored</anim>
+			<transformskipplacementpush>1</transformskipplacementpush>
+		</protoaction>
+	</unit>
+
+	<unit name="CryoStrikerXVI">
+		<displaynameid>STR_UNIT_CRYOSTRIKERXVI_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_CRYOSTRIKERXVI_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_CRYOSTRIKERXVI_SR</shortrollovertextid>
+		<icon>resources\atlantean\player_color\units\argus_icon.png</icon>
+		<animfile>atlantean\units\myth\argus\argus.xml</animfile>
+		<soundsetfile>shared\vo\cheat\ufo\ufo.xml</soundsetfile>
+		<obstructionradiusx>1.2400</obstructionradiusx>
+		<obstructionradiusz>1.2400</obstructionradiusz>
+		<selectionradiusx>1.5000</selectionradiusx>
+		<selectionradiusz>1.7500</selectionradiusz>
+		<impacttype>Armoured</impacttype>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>land</movementtype>
+		<turnrate>18.0000</turnrate>
+		<heighthitpointbaroffset>1.50</heighthitpointbaroffset>
+		<initialhitpoints>640.0000</initialhitpoints>
+		<maxhitpoints>640.0000</maxhitpoints>
+		<trainpoints>20.0000</trainpoints>
+		<weightclass>9</weightclass>
+		<populationcount>3</populationcount>
+		<maxvelocity>4.3000</maxvelocity>
+		<rechargetime>25.0000</rechargetime>
+		
+		<los>16.0000</los>
+		<bloodgroupoverride>noblood</bloodgroupoverride>
+		<cost resourcetype="Gold">250.0000</cost>
+		<cost resourcetype="Favor">25.0000</cost>
+		<armor type="Hack" value="0.5000"></armor>
+		<armor type="Pierce" value="0.5500"></armor>
+		<armor type="Crush" value="0.8000"></armor>
+		<unittype>LogicalTypeNeededForVictory</unittype>
+		<unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeLandMilitary</unittype>
+		<unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+		<unittype>LogicalTypeGarrisonInShips</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeVillagersAttack</unittype>
+		<unittype>LogicalTypeHandUnitsAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeMinimapFilterMilitary</unittype>
+		<unittype>MilitaryUnit</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>Unit</unittype>
+		<unittype>Ranged</unittype>	
+	
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeConvertsHerds</unittype>
+		<unittype>LogicalTypeEarthquakeAttack</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeValidMeteorTarget</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeValidSpyTarget</unittype>
+		<unittype>LogicalTypeValidFrostTarget</unittype>
+		<unittype>LogicalTypeValidTraitorTarget</unittype>
+		<unittype>LogicalTypeHealed</unittype>
+		<unittype>LogicalTypeValidShockwaveTarget</unittype>
+		<unittype>LogicalTypeValidBloodPactTarget</unittype>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>ObscuredByUnits</flag>
+		<flag>CommonCommands</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<flag>PreferSkeletonAsBonePile</flag>
+		<flag>AlwaysShowAbilities</flag>
+		<flag>HasDefaultAttack</flag>
+		<initialshading type="frost" factor="1"></initialshading>
+		<tactics>mcmt_cryostriker.tactics</tactics>
+		<protoaction>
+			<name>HunterSeekerMissiles</name>
+			<rof>2.000000</rof>
+			<damage type="Divine">10.000000</damage>
+			<damagearea>3.500000</damagearea>
+			<damageflags>Nature|Enemy</damageflags>
+			<maxrange>16.000000</maxrange>
+			<projectile>ProjectilePriestPharaoh</projectile>
+			<impacteffect>effects\impacts\fireball</impacteffect>
+			<numberprojectiles>3</numberprojectiles>
+			<volleymode>1</volleymode>
+			<defaultattack>1</defaultattack>
+		</protoaction>
+		<protoaction>
+			<name>HunterSeekerMissilesBarrage</name>
+			<rof>2.000000</rof>
+			<damage type="Divine">10.000000</damage>
+			<damagearea>3.500000</damagearea>
+			<damageflags>Nature|Enemy</damageflags>
+			<maxrange>16.000000</maxrange>
+			<projectile>ProjectilePriestPharaoh</projectile>
+			<impacteffect>effects\impacts\fireball</impacteffect>
+			<numberprojectiles>5</numberprojectiles>
+			<volleymode>1</volleymode>
+		</protoaction>
+		<protoaction>
+			<name>DelayedTransform</name>
+			<type>DelayedTransform</type>
+			<modifyprotoid>CryoStrikerXVI_Chopper</modifyprotoid>
+			<modifyduration>2000</modifyduration>
+			<anim>Bored</anim>
+			<transformskipplacementpush>1</transformskipplacementpush>
+		</protoaction>
+	</unit>
+	<unit name="CryoStrikerXVI_Chopper">
+		<displaynameid>STR_UNIT_CRYOSTRIKERXVI_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_CRYOSTRIKERXVI_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_CRYOSTRIKERXVI_SR</shortrollovertextid>
+		<icon>resources\atlantean\player_color\units\argus_icon.png</icon>
+		<animfile>mcmt\units\futuretech\cryostriker_chopper.xml</animfile>
+		<soundsetfile>shared\vo\cheat\ufo\ufo.xml</soundsetfile>
+		<obstructionradiusx>1.2400</obstructionradiusx>
+		<obstructionradiusz>1.2400</obstructionradiusz>
+		<selectionradiusx>1.5000</selectionradiusx>
+		<selectionradiusz>1.7500</selectionradiusz>
+		<impacttype>Armoured</impacttype>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>air</movementtype>
+		<turnrate>18.0000</turnrate>
+		<heighthitpointbaroffset>1.50</heighthitpointbaroffset>
+		<initialhitpoints>640.0000</initialhitpoints>
+		<maxhitpoints>640.0000</maxhitpoints>
+		<trainpoints>20.0000</trainpoints>
+		<weightclass>9</weightclass>
+		<populationcount>3</populationcount>
+		<maxvelocity>4.3000</maxvelocity>
+		<rechargetime>15.0000</rechargetime>
+		
+		<los>16.0000</los>
+		<bloodgroupoverride>noblood</bloodgroupoverride>
+		<cost resourcetype="Gold">250.0000</cost>
+		<cost resourcetype="Favor">25.0000</cost>
+		<armor type="Hack" value="0.5000"></armor>
+		<armor type="Pierce" value="0.5500"></armor>
+		<armor type="Crush" value="0.8000"></armor>
+		<unittype>LogicalTypeMinimapFilterEconomic</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeHealed</unittype>
+		<unittype>Unit</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>AbstractFlyingUnit</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeValidSpyTarget</unittype>
+		<unittype>LogicalTypeValidTraitorTarget</unittype>
+		<unittype>LogicalTypeEasySelectAvoid</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeValidBloodPactTarget</unittype>
+		<flag>FlyingUnit</flag>
+		<flag>NoTieToGround</flag>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>ExcludeFromIdleQuery</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<flag>GroupSelection</flag>
+		<flag>CorpseDecays</flag>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>ObscuredByUnits</flag>
+		<flag>CommonCommands</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<flag>PreferSkeletonAsBonePile</flag>
+		<flag>AlwaysShowAbilities</flag>
+		<initialshading type="frost" factor="1"></initialshading>
+		<tactics>mcmt_cryostriker_chopper.tactics</tactics>
+		<protoaction>
+			<name>HunterSeekerMissiles</name>
+			<rof>2.8000000</rof>
+			<damage type="Divine">5.000000</damage>
+			<damagearea>3.500000</damagearea>
+			<damageflags>Nature|Enemy</damageflags>
+			<maxrange>16.000000</maxrange>
+			<projectile>ProjectilePriestPharaoh</projectile>
+			<impacteffect>effects\impacts\fireball</impacteffect>
+			<numberprojectiles>5</numberprojectiles>
+			<volleymode>1</volleymode>
+		</protoaction>
+		<protoaction>
+			<name>CryoBeamAttack</name>
+			<rof>1.000000</rof>
+			<maxrange>20.000000</maxrange>
+			<onhiteffect type="ProgFreeze" duration="8.2" rate="0.15" freezeduration="5.0" stack="">
+				<target attacktype="Unit"></target>
+				<target ignoretype="AbstractTitan"></target>
+			</onhiteffect>
+			<projectile>ProjectileChanequeLazer</projectile>
+			<impacteffect>effects\impacts\onmyoji</impacteffect>	
+		</protoaction>
+		<protoaction>
+			<name>SwitchTactic</name>
+			<type>SwitchTactic</type>
+			<anim>Switch</anim>
+			<chargeaction>1</chargeaction>
+		</protoaction>
+		<protoaction>
+			<name>DelayedTransform</name>
+			<type>DelayedTransform</type>
+			<modifyprotoid>CryoStrikerXVI</modifyprotoid>
 			<modifyduration>2000</modifyduration>
 			<anim>Bored</anim>
 			<transformskipplacementpush>1</transformskipplacementpush>

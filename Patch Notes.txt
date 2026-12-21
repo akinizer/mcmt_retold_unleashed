@@ -347,6 +347,15 @@
                 - MechaTenguAir:
                     - fast aerial unit, volley
                     - anti-air
+            - CryostrikerXVI:
+                - HunterSeekerMissiles (default attack): anti-air volley
+                - HunterSeekerMissilesBarrage (charged ability): anti-air volley
+                - DelayedTransform: CryostrikerXVI_Chopper
+                - CryostrikerXVI_Chopper:
+                    - switchtactics: barrage,cryo
+                    - CryoBeamAttack: anti-ground progfreeze unit not titan
+                    - HunterSeekerMissiles: anti-ground volley
+
         - Rifleman Infantries:
             - RiflemanAutoGunner: medium range, high rof, strong against humans, effective against tougher units, based on gattling logic
             - RiflemanSemiAutogunner: medium-long range, high rof, strong against humans, based on assault rifle logic
@@ -358,7 +367,6 @@
             - HoverTank: speed+, amphibious, reflect
             - DeathTower: Projectiile upgrade, amphibious, RangedAttack rof+
             - Venerable Rank for both units 
-
 
 5. Norse reworks from mcmt mod and new improvements
 - popcost:

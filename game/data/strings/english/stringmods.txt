@@ -371,6 +371,13 @@ ID = "STR_UNIT_MECHATENGU_LR"   ;   Str = "Finest form of avian technology that 
 ID = "STR_UNIT_MECHATENGU_JET_NAME"   ;   Str = "Mecha Tengu (Jet Form)"
 ID = "STR_UNIT_MECHATENGU_JET_LR"   ;   Str = "Finest form of avian technology that meets with aesthetics of culture. The unit can swith between walker and jet forms. Jet form is armed with anti-air hunter blasters"
 
+ID = "STR_UNIT_CRYOSTRIKERXVI_NAME"   ;   Str = "Cryostriker XVI"
+ID = "STR_UNIT_CRYOSTRIKERXVI_SR"   ;   Str = "Transformatory Hover Unit"
+ID = "STR_UNIT_CRYOSTRIKERXVI_LR"   ;   Str = "Finest form of avian technology that meets with aesthetics of culture. The unit can swith between hover and chopper forms. Hover form is armed with anti-air seekers"
+
+ID = "STR_UNIT_CRYOSTRIKERXVI_CHOPPER_NAME"   ;   Str = "Cryostriker XVI (Chopper Form)"
+ID = "STR_UNIT_CRYOSTRIKERXVI_CHOPPER_LR"   ;   Str = "Finest form of avian technology that meets with aesthetics of culture. The unit can swith between hover and chopper forms. Chopper form is armed with anti-ground seekers and cryobeam"
+
 ID = "STR_UNIT_RIFLEMAN_AUTOGUNNER_NAME" ; Str = "Autogunner Rifleman"
 ID = "STR_UNIT_RIFLEMAN_AUTOGUNNER_LR" ; Str = "Heavy automatic infantry armed with a rapid-fire rotary cannon that unleashes a relentless stream of rounds."
 ID = "STR_UNIT_RIFLEMAN_AUTOGUNNER_SR" ; Str = "Rapid-fire rotary infantry."
@@ -1644,7 +1651,7 @@ ID = "STR_POWER_PSIONIC_LEVITATION_LR"   ;   Str = "Psionic Energy Unleashed to 
 ID = "STR_POWER_TSUNAMI_GENERATOR"   ;   Str = "Tsunami Generator"
 ID = "STR_POWER_TSUNAMI_GENERATOR_LR"   ;   Str = "Seismic Wave Superweapon Unleashed by Worldbreaker Super Battleship"
 
-// SPECIAL ACTIONS AND ABILITIES
+// SPECIAL ACTIONS AND ABILITIES - GENERAL
 ID = "STR_ACTION_TRANSFORM"   ;   Str = "Transform"
 ID = "STR_ACTION_DEPLOY"   ;   Str = "Deploy"
 ID = "STR_ACTION_UNDEPLOY"   ;   Str = "Undeploy"
@@ -1652,9 +1659,20 @@ ID = "STR_ACTION_UNDEPLOY"   ;   Str = "Undeploy"
 ID = "STR_ABILITY_TRANSFORM"   ;   Str = "Transform"
 ID = "STR_ABILITY_TRANSFORM_LR"   ;   Str = "This unit has an ability to transform"
 
+ID = "STR_ABILITY_ABSTRACT_SWITCH_TACTIC" ;  Str = "Switch Weapon"
+ID = "STR_ABILITY_ABSTRACT_SWITCH_TACTIC_DEFAULT_LR" ;  Str = "This unit has multiple attack modes. Switch to access alternative mode"
+ID = "STR_ABILITY_ABSTRACT_SWITCH_TACTIC_ALTERNATIVE_LR" ;  Str = "This unit has multiple attack modes. Switch to access default mode"
+
+// SPECIAL ACTIONS AND ABILITIES - SPECIALIZED
 ID = "STR_ACTION_RANGEDATTACKSOLAR"   ;   Str = "Holy Grenade Attack"
 ID = "STR_ACTION_RANGEDATTACKAQUATIC"   ;   Str = "Hydro Mine Attack"
 ID = "STR_ACTION_RANGEDATTACKCORRUPTION"   ;   Str = "Miasma Bomb Attack"
+
+ID = "STR_ACTION_HUNTER_SEEKER_MISSILES"   ;   Str = "Hunter-seeker Missiles"
+ID = "STR_ACTION_HUNTER_SEEKER_MISSILES_BARRAGE"   ;   Str = "Hunter-seeker Barrage"
+ID = "STR_ACTION_CRYOFREEZE_BEAM"   ;   Str = "Cryofreeze Beam"
+ID = "STR_ABILITY_HUNTERSEEKER_BARRAGE"   ;   Str = "Hunter-seeker Barrage"
+ID = "STR_ABILITY_HUNTERSEEKER_BARRAGE_LR"   ;   Str = "This unit launches a volley of missiles"
 
 ID = "STR_ACTION_DEMOLITION_ATTACK"   ;   Str = "Demolition Attack"
 ID = "STR_ACTION_DEFLECT_ATTACK"   ;   Str = "Deflect Attack"

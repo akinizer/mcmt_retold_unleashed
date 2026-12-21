@@ -1467,6 +1467,7 @@
 		<displaynameid>STR_ABILITY_TRANSFORM</displaynameid>
 		<rolloverid>STR_ABILITY_TRANSFORM_LR</rolloverid>
 		<icon>egyptian\static_color\abilities\roc_ability_icon.png</icon>
+		<replaceicon>egyptian\static_color\abilities\roc_ability_icon.png</replaceicon>
 		<activetime>4</activetime>
 		<radius>5.0</radius>
 		<placement ally="">Unit</placement>
@@ -1939,6 +1940,15 @@
 		<abstractplacementtargettype>Unit</abstractplacementtargettype>
 		<unitaction>LightningAttack</unitaction>
 	</power>
+	<power name="MCMT_AbstractSwitchTactic" type="UnitAction">
+		<displaynameid>STR_ABILITY_ABSTRACT_SWITCH_TACTIC</displaynameid>
+		<rolloverid>STR_ABILITY_ABSTRACT_SWITCH_TACTIC_DEFAULT_LR</rolloverid>
+		<replacerolloverid>STR_ABILITY_ABSTRACT_SWITCH_TACTIC_ALTERNATIVE_LR</replacerolloverid>
+		<icon>chinese\static_color\abilities\nezha_ability_c_icon.png</icon>
+		<replaceicon>chinese\static_color\abilities\nezha_ability_b_icon.png</replaceicon>
+		<placement>Skip</placement>
+		<unitaction>SwitchTactic</unitaction>
+	</power>
 	<!--ChargedAbility Special-->
 	<power name="AbilityTrackerDevice" type="UnitAction">
 		<displaynameid>STR_ABILITY_TRACKERDEVICE_NAME</displaynameid>
@@ -2111,5 +2121,14 @@
 		<placement ally="">Unit</placement>
 		<abstractplacementtargettype>Herdable</abstractplacementtargettype>
 		<unitaction>BeamAttackAbductCow</unitaction>
+	</power>
+	<power name="AbilityHunterSeekerBarrage" type="UnitAction">
+		<displaynameid>STR_ABILITY_HUNTERSEEKER_BARRAGE</displaynameid>
+		<rolloverid>STR_ABILITY_HUNTERSEEKER_BARRAGE_LR</rolloverid>
+		<icon>atlantean\static_color\god_powers\valor_icon.png</icon>
+		<replaceicon>atlantean\static_color\god_powers\valor_icon.png</replaceicon>
+		<placement ally="">Unit</placement>
+		<abstractplacementtargettype>Herdable</abstractplacementtargettype>
+		<unitaction>HunterSeekerMissilesBarrage</unitaction>
 	</power>
 </powersmod>

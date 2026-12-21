@@ -234,6 +234,14 @@
 	<MechaTenguJet>
 		<ability>MCMT_AbstractUnitTransform<rof>5</rof><castonself>true</castonself><noautocast>true</noautocast></ability>
 	</MechaTenguJet>
+	<CryoStrikerXVI>
+		<ability>MCMT_AbstractUnitTransform<rof>5</rof><castonself>true</castonself><noautocast>true</noautocast></ability>
+		<ability>AbilityHunterSeekerBarrage<chargetimeasrof>1</chargetimeasrof></ability>
+	</CryoStrikerXVI>
+	<CryoStrikerXVI_Chopper>
+		<ability>MCMT_AbstractUnitTransform<rof>5</rof><castonself>true</castonself><noautocast>true</noautocast></ability>
+		<ability>MCMT_AbstractSwitchTactic<chargetimeasrof>1</chargetimeasrof><castonself>true</castonself><noautocast>true</noautocast><donotforcestop>true</donotforcestop></ability>
+	</CryoStrikerXVI_Chopper>
 		<!--Greek Special Units -->
 	<Pegasus>
 		<ability>MCMT_Descend<rof>5</rof><castonself>true</castonself><noautocast>true</noautocast></ability>
@@ -243,10 +251,10 @@
 	</PegasusGroundedMessenger>
 		<!--Greek Military Units -->
 	<Gastraphetoros>
-		<ability>NeZhaYouthSwitchTactic<chargetimeasrof>1</chargetimeasrof><castonself>true</castonself><noautocast>true</noautocast><donotforcestop>true</donotforcestop></ability>
+		<ability>MCMT_AbstractSwitchTactic<chargetimeasrof>1</chargetimeasrof><castonself>true</castonself><noautocast>true</noautocast><donotforcestop>true</donotforcestop></ability>
 	</Gastraphetoros>
 	<Petrobolos>
-		<ability>NeZhaYouthSwitchTactic<tech>ShaftsOfPlague</tech><chargetimeasrof>1</chargetimeasrof><castonself>true</castonself><noautocast>true</noautocast><donotforcestop>true</donotforcestop></ability>
+		<ability>MCMT_AbstractSwitchTactic<tech>ShaftsOfPlague</tech><chargetimeasrof>1</chargetimeasrof><castonself>true</castonself><noautocast>true</noautocast><donotforcestop>true</donotforcestop></ability>
 	</Petrobolos>
 		<!--Greek-MythUnit-->
 	<MirageTank>
@@ -511,7 +519,7 @@
 		<ability>AbilityAutoScout<noautocast>true</noautocast></ability>
 	</WanderingTurkey>	
 	<CaravanAztec>
-		<ability>NeZhaYouthSwitchTactic<tech>CuicacalliTraining</tech><chargetimeasrof>1</chargetimeasrof><castonself>true</castonself><noautocast>true</noautocast><donotforcestop>true</donotforcestop></ability>
+		<ability>MCMT_AbstractSwitchTactic<tech>CuicacalliTraining</tech><chargetimeasrof>1</chargetimeasrof><castonself>true</castonself><noautocast>true</noautocast><donotforcestop>true</donotforcestop></ability>
 	</CaravanAztec>
 		<!--Aztec-Myth-->
 	<Tunkuluchu>
