@@ -5,7 +5,6 @@ HarvesterTank:
 - command:
     - propaganda: areaboost
     - bunker: 5 passengers, hp scale by contained
-    - gattling: dependant, anti-air, volley numprojectile 2
 
 special:
 - ballista: ice lance switch mode

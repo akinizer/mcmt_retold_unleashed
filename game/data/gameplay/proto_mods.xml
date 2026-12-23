@@ -23536,6 +23536,144 @@
 		<turnrate>3.0000</turnrate>
 		<initialhitpoints>400.0000</initialhitpoints>
 		<maxhitpoints>400.0000</maxhitpoints>
+		<trainpoints>40.0000</trainpoints>
+		<weightclass>8</weightclass>
+		<populationcount>3</populationcount>
+		<maxvelocity>2.9000</maxvelocity>
+		<los>22.0000</los>
+		<bloodgroupoverride>noblood</bloodgroupoverride>
+		<cost resourcetype="Gold">1800.0000</cost>
+		<cost resourcetype="Wood">200.0000</cost>
+		<cost resourcetype="Favor">5.0000</cost>
+		<armor type="Hack" value="0.6000"></armor>
+		<armor type="Pierce" value="0.7000"></armor>
+		<armor type="Crush" value="0.8500"></armor>
+		<unittype>LogicalTypeNeededForVictory</unittype>
+		<unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeLandMilitary</unittype>
+		<unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+		<unittype>LogicalTypeGarrisonInShips</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeVillagersAttack</unittype>
+		<unittype>LogicalTypeHandUnitsAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeMinimapFilterMilitary</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>LogicalTypeAutoAttackFocusBuildings</unittype>
+		<unittype>Ranged</unittype>
+		<unittype>Unit</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>MilitaryUnit</unittype>
+		<unittype>AbstractSiegeWeapon</unittype>
+		<unittype>Hero</unittype>
+		<unittype>MajorHero</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeConvertsHerds</unittype>
+		<unittype>LogicalTypeEarthquakeAttack</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeValidMeteorTarget</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeValidFrostTarget</unittype>
+		<unittype>LogicalTypeValidTraitorTarget</unittype>
+		<unittype>LogicalTypeValidSpyTarget</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeHealed</unittype>
+		<unittype>LogicalTypeValidShockwaveTarget</unittype>
+		<unittype>LogicalTypeValidBloodPactTarget</unittype>
+		<flag>OrientUnitWithGround</flag>
+		<flag>RotateInPlace</flag>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>ObscuredByUnits</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>ConstrainOrientation</flag>
+		<flag>DisplayMinimumRange</flag>
+		<flag>DisplayRange</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<flag>HasDefaultAttack</flag>
+		<flag>ExperienceUnit</flag>
+		
+		<command row="1" column="5">HarvesterTankGattling</command>
+		<initialshading type="bronze" factor="1"></initialshading>
+		<tactics>mcmt_harvester_tank.tactics</tactics>
+		<protoaction>
+			<name>LeechBeam</name>
+			<rof>1.000000</rof>
+			<damage type="Divine">1.00000</damage>
+			<damagebonus type="Building">5.000000</damagebonus>
+			<maxrange>22.000000</maxrange>
+			<projectile>ProjectileChanequeLazer</projectile>
+			<onhiteffect type="Lifesteal" rate="0.5" targetunittype="Building"></onhiteffect>
+			<defaultattack>1</defaultattack>
+		</protoaction>		
+		<protoaction>
+			<name>HeroRingOnSelf</name>
+			<type>Modify</type>
+			<persistent>1</persistent>
+			<modelattachment>vfx\glow\hero_glow_ring_large.xml</modelattachment>
+			</protoaction>
+		<protoaction>
+			<name>HeroGlowOnSelf</name>
+			<type>Modify</type>
+			<modifyselfonly>1</modifyselfonly>
+			<persistent>1</persistent>
+			<modelattachment>vfx\glow\hero_glow.xml</modelattachment>
+			<modelattachmentbone>Spine</modelattachmentbone>
+		</protoaction>
+
+		<veterancyranks>
+			<rank><numkills>5</numkills></rank>
+			<rank><numkills>12</numkills></rank>
+			<rank><numkills>18</numkills></rank>
+			<rank><numkills>24</numkills></rank>
+			<rank><numkills>30</numkills></rank>
+		</veterancyranks>
+		<veterancybonus>
+			<rank id="0">
+				<veterancymodify modifytype="ROF">0.8000</veterancymodify>
+				<veterancymodify modifytype="MaxHP">1.4000</veterancymodify>
+			</rank>
+			<rank id="1">
+				<veterancymodify modifytype="ROF">0.7000</veterancymodify>
+				<veterancymodify modifytype="MaxHP">1.8000</veterancymodify>
+			</rank>
+			<rank id="2">
+				<veterancymodify modifytype="ROF">0.6000</veterancymodify>
+				<veterancymodify modifytype="MaxHP">2.2000</veterancymodify>
+			</rank>
+			<rank id="3">
+				<veterancymodify modifytype="ROF">0.5000</veterancymodify>
+				<veterancymodify modifytype="MaxHP">2.6000</veterancymodify>
+			</rank>
+			<rank id="4">
+				<veterancymodify modifytype="ROF">0.4000</veterancymodify>
+				<veterancymodify modifytype="MaxHP">3.0000</veterancymodify>
+			</rank>
+			<includetypes><unittype>Unit</unittype></includetypes>
+		</veterancybonus>
+	</unit>
+	<unit name="HarvesterTankGattling">
+		<displaynameid>STR_UNIT_HARVESTER_TANK_GATTLING_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_HARVESTER_TANK_GATTLING_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_HARVESTER_TANK_GATTLING_SR</shortrollovertextid>
+		
+		<icon>resources\atlantean\player_color\units\fire_siphon_icon.png</icon>
+		<animfile>mcmt\units\futuretech\graviton_tank.xml</animfile>
+		<soundsetfile>atlantean\vo\fire_siphon\fire_siphon.xml</soundsetfile>
+		<obstructionradiusx>1.4900</obstructionradiusx>
+		<obstructionradiusz>1.4900</obstructionradiusz>
+		<selectionradiusx>2.2500</selectionradiusx>
+		<selectionradiusz>2.2500</selectionradiusz>
+		<impacttype>Metal</impacttype>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>land</movementtype>
+		<flag>TieToWaterSurface</flag>
+
+		<turnrate>3.0000</turnrate>
+		<initialhitpoints>400.0000</initialhitpoints>
+		<maxhitpoints>400.0000</maxhitpoints>
 		<trainpoints>19.0000</trainpoints>
 		<weightclass>8</weightclass>
 		<populationcount>5</populationcount>
@@ -23595,13 +23733,17 @@
 		<flag>CreateUnitGroupAutomatically</flag>
 		<flag>HasDefaultAttack</flag>
 		<flag>ExperienceUnit</flag>
+		<flag>DependentAttack</flag>
+
+		<dependentunit>CustomDependantUnit_HarvesterTank_Gattling</dependentunit>
 		<initialshading type="bronze" factor="1"></initialshading>
 		<tactics>mcmt_harvester_tank.tactics</tactics>
 		<protoaction>
 			<name>LeechBeam</name>
 			<rof>1.000000</rof>
-			<damage type="Divine">5.00000</damage>
-			<maxrange>28.000000</maxrange>
+			<damage type="Divine">1.00000</damage>
+			<damagebonus type="Building">5.000000</damagebonus>
+			<maxrange>22.000000</maxrange>
 			<projectile>ProjectileChanequeLazer</projectile>
 			<onhiteffect type="Lifesteal" rate="0.5" targetunittype="Building"></onhiteffect>
 			<defaultattack>1</defaultattack>
@@ -40571,6 +40713,81 @@
 			<maxrange>16.000000</maxrange>
 			<projectile>ProjectileBallOfFireAsura</projectile>
 			<impacteffect>effects\impacts\crush_medium</impacteffect>
+		</protoaction>
+		<protoaction>
+			<name>Drone</name>
+			<type>Drone</type>
+			<persistent>1</persistent>
+		</protoaction>
+	</unit>
+	
+	<unit name="CustomDependantUnit_HarvesterTank_Gattling">
+		<displaynameid>STR_HOVER_TRANSPORT_DEFENSIVETURRET_NAME</displaynameid>
+		<animfile>mcmt\units\dependants\chargedattack_dependant.xml</animfile>
+		<obstructionradiusx>0.1000</obstructionradiusx>
+		<obstructionradiusz>0.1000</obstructionradiusz>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>air</movementtype>
+		<turnrate>18.0000</turnrate>
+		<initialhitpoints>100.0000</initialhitpoints>
+		<maxhitpoints>100.0000</maxhitpoints>
+		<maxvelocity>0</maxvelocity>
+		<los>18.0000</los>
+		<unittype>Unit</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>Ranged</unittype>
+		<unittype>MilitaryUnit</unittype>
+		<unittype>LogicalTypeGarrisonInShips</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeValidFrostTarget</unittype>
+		<unittype>LogicalTypeValidShockwaveTarget</unittype>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>CommonCommands</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>NonCollideable</flag>
+		<flag>NoHPBar</flag>
+		<flag>Invulnerable</flag>
+		<flag>NotSelectable</flag>
+		<flag>NotSearchable</flag>
+		<flag>DoNotShowOnMiniMap</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<flag>NotPlayerPlaceable</flag>
+		<flag>DependentAttach</flag>
+		<flag>NoTieToGround</flag>
+		<flag>DirectProjectile</flag>
+
+		<rechargetime>15.0000</rechargetime>
+		<tactics>rangedattack_chargedrangedattack.tactics</tactics>
+		<protoaction>
+			<name>RangedAttack</name>
+			<rof>0.600000</rof>
+			<damage type="Pierce">12.000000</damage>
+			<damagebonus type="AbstractFlyingUnit">2.500000</damagebonus>
+			<maxrange>28.000000</maxrange>
+			<projectile>ProjectileBlowDart</projectile>
+			<numberprojectiles>2</numberprojectiles>
+			<autoretarget>1</autoretarget>
+			<canattackground>1</canattackground>
+			<impacteffect>effects\impacts\pierce</impacteffect>
+			<maxspread>5.0</maxspread>
+			<volleymode></volleymode>
+		</protoaction>
+		<protoaction>
+			<name>ChargedRangedAttack</name>
+			<rof>0.600000</rof>
+			<damage type="Hack">12.000000</damage>
+			<damagebonus type="MythUnit">5.000000</damagebonus>
+			<damagebonus type="Ship">5.000000</damagebonus>
+			<maxrange>28.000000</maxrange>
+			<projectile>ProjectilePriestPharaoh</projectile>
+			<numberprojectiles>2</numberprojectiles>
+			<autoretarget>1</autoretarget>
+			<canattackground>1</canattackground>
+			<impacteffect>effects\impacts\onmyoji</impacteffect>
+			<volleymode></volleymode>
+			<anim>RangedAttack</anim>
 		</protoaction>
 		<protoaction>
 			<name>Drone</name>

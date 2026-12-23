@@ -347,7 +347,10 @@
             - HarvesterTank:
                 - hero futuretech siege unit
                 - veterancy unit: rof, maxhp
-                - LeechBeam: lifesteal building
+                - LeechBeam: lifesteal building, damagebonus vs building, lifesteal building
+                - gattling attachment mode: 
+                    - rangedattack / gattling: bonus vs light unit & flying unit
+                    - chargerangedattack / plasma missiles: bonus vs mythunit & ship
 
             - DeathTower:
                 - RangedAttack: semi-auto ProjectileBallistaShot, ProjectilePharaohPrisest (SchematicsOfAdeptusMechanikus), anit-unit

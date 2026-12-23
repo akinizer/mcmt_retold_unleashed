@@ -19,4 +19,9 @@
 		<to>OilRigPacked</to>
 		<command>OilrigPackup</command>
 	</transform>
+    <transform>
+		<from>HarvesterTank</from>
+		<to>HarvesterTankGattling</to>
+		<command>HarvesterTankGattling</command>
+	</transform>
 </unittransformmods>

@@ -40,6 +40,15 @@
 		<researchonselected></researchonselected>
 		<reusable></reusable>
 	</protounitcommand>
-
-	
+    <protounitcommand>
+		<name>HarvesterTankGattling</name>
+		<icon>resources\tech\anti-air.png</icon>
+		<associatedtech>HarvesterTankGattling</associatedtech>
+		<displaynameid>STR_TRANSFORM_TO_HARVESTERTANK_GATTLING</displaynameid>
+		<rollovertextid>STR_TRANSFORM_TO_HARVESTERTANK_GATTLING_LR</rollovertextid>
+		<transform></transform>
+		<unitcommand></unitcommand>
+		<researchonselected></researchonselected>
+		<reusable></reusable>
+	</protounitcommand>	
 </protounitcommandmods>

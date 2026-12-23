@@ -366,8 +366,12 @@ ID = "STR_UNIT_GRAVITON_TANK_SR"   ;   Str = "Magnetic Hover Unit"
 ID = "STR_UNIT_GRAVITON_TANK_LR"   ;   Str = "Graviton Tank is a finest craftmanship in the hands of Automaton Prof. Daedalus and artisans from Magnesia with applications of Automaton Propulsion Engines"
 
 ID = "STR_UNIT_HARVESTER_TANK_NAME"   ;   Str = "Harvester Tank"
-ID = "STR_UNIT_HARVESTER_TANK_SR"   ;   Str = "Adaptive Hover Unit"
-ID = "STR_UNIT_HARVESTER_TANK_LR"   ;   Str = "Graviton Tank is a finest craftmanship in the hands of Automaton Prof. Daedalus and artisans from Magnesia with applications of Automaton Propulsion Engines"
+ID = "STR_UNIT_HARVESTER_TANK_SR"   ;   Str = "Multi-purpose Siege Hover Unit"
+ID = "STR_UNIT_HARVESTER_TANK_LR"   ;   Str = "Harvester Tank is a secret weapon in the hands of Automaton Prof. Daedalus that unleashes power of adaptive armor and leech beam that regenerates the hull indefinitely"
+
+ID = "STR_UNIT_HARVESTER_TANK_GATTLING_NAME"   ;   Str = "Harvester Tank (Gattling)"
+ID = "STR_UNIT_HARVESTER_TANK_GATTLING_SR"   ;   Str = "Harvester Tank with arsenal superiority"
+ID = "STR_UNIT_HARVESTER_TANK_GATTLING_LR"   ;   Str = "Gattling mode comes with additional arsenals that can provide extra annihilation. Gattling is strong vs light and aerial units. Plasma missile arsenal is strong vs myth units and ships"
 
 ID = "STR_UNIT_HELEPOLIS_DEATH_TOWER_NAME"   ;   Str = "Death Tower"
 ID = "STR_UNIT_HELEPOLIS_DEATH_TOWER_VENERABLE_NAME"   ;   Str = "Venerable Death Tower"
@@ -1827,6 +1831,9 @@ ID = "STR_TRANSFORM_TO_WALLCRUSHER_LR"   ;   Str = "Enable fireports for heavy a
 
 ID = "STR_TRANSFORM_TO_WALLCHARGER"   ;   Str = "Charger Fireport"
 ID = "STR_TRANSFORM_TO_WALLCHARGER_LR"   ;   Str = "Enable fireports for rapid archers"
+
+ID = "STR_TRANSFORM_TO_HARVESTERTANK_GATTLING"   ;   Str = "Gattling Attachment"
+ID = "STR_TRANSFORM_TO_HARVESTERTANK_GATTLING_LR"   ;   Str = "Enable gattling anti-air support for Harvester Tank"
 
 // GOD POWERS
 ID = "STR_POWER_ETERNALMOON"   ;   Str = "Eternal Moon"

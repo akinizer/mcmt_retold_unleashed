@@ -3138,6 +3138,8 @@
           <target type="ProtoUnit">RiflemanAutogunner</target></effect>
         <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
           <target type="ProtoUnit">RiflemanSniper</target></effect>
+
+        <effect type="TechStatus" status="active">HarvesterTankGattling</effect>
       </effects>
     </tech>
 
@@ -13884,5 +13886,17 @@
     <status>UNOBTAINABLE</status>
     <flag>HideAllNotifications</flag>
     <techtype>ResearchableCommand</techtype>
+  </tech>
+
+  <tech name="HarvesterTankGattling" type="Normal">
+    <displaynameid>STR_TRANSFORM_TO_HARVESTERTANK_GATTLING</displaynameid>
+    <rollovertextid>STR_TRANSFORM_TO_HARVESTERTANK_GATTLING_LR</rollovertextid>
+    <icon>resources\tech\anti-air.png</icon>
+    <cost resourcetype="Favor">10.0000</cost>
+    <researchpoints>5.0000</researchpoints>
+    <status>OBTAINABLE</status>
+    <flag>HideAllNotifications</flag>
+    <techtype>ResearchableCommand</techtype>
+    <techtype>SocketTechnology</techtype>
   </tech>
 </techtreemods>
