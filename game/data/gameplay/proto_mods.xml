@@ -8529,7 +8529,7 @@
 				<veterancymodify modifytype="MaxHP">2.2000</veterancymodify>
 			</rank>
 			<rank id="3">
-				<veterancymodify modifytype="ROF">0.7000</veterancymodify>
+				<veterancymodify modifytype="ROF">0.5000</veterancymodify>
 				<veterancymodify modifytype="MaxHP">2.6000</veterancymodify>
 			</rank>
 			<rank id="4">
@@ -8581,7 +8581,7 @@
 				<veterancymodify modifytype="MaximumRange">1.0</veterancymodify>
 			</rank>
 			<rank id="3">
-				<veterancymodify modifytype="ROF">0.7000</veterancymodify>
+				<veterancymodify modifytype="ROF">0.5000</veterancymodify>
 				<veterancymodify modifytype="MaxHP">2.6000</veterancymodify>
 				<veterancymodify modifytype="VisualScale">0.1</veterancymodify>
 				<veterancymodify modifytype="MaximumRange">1.25</veterancymodify>
@@ -12828,9 +12828,11 @@
 		<train row="1" column="2">DeathTower</train>
 		<train row="1" column="3">HoverTank</train>
 		<tech row="1" column="5">SchematicsOfAdeptusMechanikus</tech>
+
 		<train row="2" column="0">MechaTengu</train>
 		<train row="2" column="1">CryoStrikerXVI_Chopper</train>
 		<train row="2" column="3">GravitonTank</train>
+		<train row="2" column="4">HarvesterTank</train>
 
 		<train row="3" column="0">RiflemanMinigunner</train>
 		<train row="3" column="1">RiflemanSemiautogunner</train>
@@ -23513,6 +23515,142 @@
 			<projectile>ProjectileUFOLazer</projectile>
 			<defaultattack>1</defaultattack>
 		</protoaction>
+	</unit>
+	<unit name="HarvesterTank">
+		<displaynameid>STR_UNIT_HARVESTER_TANK_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_HARVESTER_TANK_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_HARVESTER_TANK_SR</shortrollovertextid>
+		
+		<icon>resources\atlantean\player_color\units\fire_siphon_icon.png</icon>
+		<animfile>mcmt\units\futuretech\graviton_tank.xml</animfile>
+		<soundsetfile>atlantean\vo\fire_siphon\fire_siphon.xml</soundsetfile>
+		<obstructionradiusx>1.4900</obstructionradiusx>
+		<obstructionradiusz>1.4900</obstructionradiusz>
+		<selectionradiusx>2.2500</selectionradiusx>
+		<selectionradiusz>2.2500</selectionradiusz>
+		<impacttype>Metal</impacttype>
+		<unitaitype>RangedCombative</unitaitype>
+		<movementtype>land</movementtype>
+		<flag>TieToWaterSurface</flag>
+
+		<turnrate>3.0000</turnrate>
+		<initialhitpoints>400.0000</initialhitpoints>
+		<maxhitpoints>400.0000</maxhitpoints>
+		<trainpoints>19.0000</trainpoints>
+		<weightclass>8</weightclass>
+		<populationcount>5</populationcount>
+		<buildlimit>2</buildlimit>
+		<maxvelocity>2.9000</maxvelocity>
+		<los>22.0000</los>
+		<bloodgroupoverride>noblood</bloodgroupoverride>
+		<cost resourcetype="Gold">600.0000</cost>
+		<cost resourcetype="Wood">200.0000</cost>
+		<cost resourcetype="Favor">5.0000</cost>
+		<armor type="Hack" value="0.6000"></armor>
+		<armor type="Pierce" value="0.7000"></armor>
+		<armor type="Crush" value="0.8500"></armor>
+		<unittype>LogicalTypeNeededForVictory</unittype>
+		<unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeLandMilitary</unittype>
+		<unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+		<unittype>LogicalTypeGarrisonInShips</unittype>
+		<unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+		<unittype>LogicalTypeVillagersAttack</unittype>
+		<unittype>LogicalTypeHandUnitsAttack</unittype>
+		<unittype>LogicalTypeRangedUnitsAttack</unittype>
+		<unittype>LogicalTypeMinimapFilterMilitary</unittype>
+		<unittype>CountsTowardMilitaryScore</unittype>
+		<unittype>LogicalTypeAutoAttackFocusBuildings</unittype>
+		<unittype>Ranged</unittype>
+		<unittype>Unit</unittype>
+		<unittype>UnitClass</unittype>
+		<unittype>MilitaryUnit</unittype>
+		<unittype>AbstractSiegeWeapon</unittype>
+		<unittype>Hero</unittype>
+		<unittype>MajorHero</unittype>
+		<unittype>LogicalTypeValidBoltTarget</unittype>
+		<unittype>LogicalTypeConvertsHerds</unittype>
+		<unittype>LogicalTypeEarthquakeAttack</unittype>
+		<unittype>LogicalTypeAffectedByRestoration</unittype>
+		<unittype>LogicalTypeValidMeteorTarget</unittype>
+		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
+		<unittype>LogicalTypeValidFrostTarget</unittype>
+		<unittype>LogicalTypeValidTraitorTarget</unittype>
+		<unittype>LogicalTypeValidSpyTarget</unittype>
+		<unittype>LogicalTypeValidTornadoAttack</unittype>
+		<unittype>LogicalTypeHealed</unittype>
+		<unittype>LogicalTypeValidShockwaveTarget</unittype>
+		<unittype>LogicalTypeValidBloodPactTarget</unittype>
+		<flag>OrientUnitWithGround</flag>
+		<flag>RotateInPlace</flag>
+		<flag>CollidesWithProjectiles</flag>
+		<flag>CorpseDecays</flag>
+		<flag>ShowGarrisonButton</flag>
+		<flag>DontRotateObstruction</flag>
+		<flag>ObscuredByUnits</flag>
+		<flag>MilitaryCommands</flag>
+		<flag>ConstrainOrientation</flag>
+		<flag>DisplayMinimumRange</flag>
+		<flag>DisplayRange</flag>
+		<flag>CreateUnitGroupAutomatically</flag>
+		<flag>HasDefaultAttack</flag>
+		<flag>ExperienceUnit</flag>
+		<initialshading type="bronze" factor="1"></initialshading>
+		<tactics>mcmt_harvester_tank.tactics</tactics>
+		<protoaction>
+			<name>LeechBeam</name>
+			<rof>1.000000</rof>
+			<damage type="Divine">5.00000</damage>
+			<maxrange>28.000000</maxrange>
+			<projectile>ProjectileChanequeLazer</projectile>
+			<onhiteffect type="Lifesteal" rate="0.5" targetunittype="Building"></onhiteffect>
+			<defaultattack>1</defaultattack>
+		</protoaction>		
+		<protoaction>
+			<name>HeroRingOnSelf</name>
+			<type>Modify</type>
+			<persistent>1</persistent>
+			<modelattachment>vfx\glow\hero_glow_ring_large.xml</modelattachment>
+			</protoaction>
+		<protoaction>
+			<name>HeroGlowOnSelf</name>
+			<type>Modify</type>
+			<modifyselfonly>1</modifyselfonly>
+			<persistent>1</persistent>
+			<modelattachment>vfx\glow\hero_glow.xml</modelattachment>
+			<modelattachmentbone>Spine</modelattachmentbone>
+		</protoaction>
+
+		<veterancyranks>
+			<rank><numkills>5</numkills></rank>
+			<rank><numkills>12</numkills></rank>
+			<rank><numkills>18</numkills></rank>
+			<rank><numkills>24</numkills></rank>
+			<rank><numkills>30</numkills></rank>
+		</veterancyranks>
+		<veterancybonus>
+			<rank id="0">
+				<veterancymodify modifytype="ROF">0.8000</veterancymodify>
+				<veterancymodify modifytype="MaxHP">1.4000</veterancymodify>
+			</rank>
+			<rank id="1">
+				<veterancymodify modifytype="ROF">0.7000</veterancymodify>
+				<veterancymodify modifytype="MaxHP">1.8000</veterancymodify>
+			</rank>
+			<rank id="2">
+				<veterancymodify modifytype="ROF">0.6000</veterancymodify>
+				<veterancymodify modifytype="MaxHP">2.2000</veterancymodify>
+			</rank>
+			<rank id="3">
+				<veterancymodify modifytype="ROF">0.5000</veterancymodify>
+				<veterancymodify modifytype="MaxHP">2.6000</veterancymodify>
+			</rank>
+			<rank id="4">
+				<veterancymodify modifytype="ROF">0.4000</veterancymodify>
+				<veterancymodify modifytype="MaxHP">3.0000</veterancymodify>
+			</rank>
+			<includetypes><unittype>Unit</unittype></includetypes>
+		</veterancybonus>
 	</unit>
 	<unit name="DeathTower">
 		<displaynameid>STR_UNIT_HELEPOLIS_DEATH_TOWER_NAME</displaynameid>

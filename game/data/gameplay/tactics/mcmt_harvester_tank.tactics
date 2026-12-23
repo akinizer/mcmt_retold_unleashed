@@ -1,0 +1,17 @@
+<tactics>
+	<action>
+		<name stringid="STR_ACTION_LEECHBEAM">LeechBeam</name>
+		<type>ChainAttack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>Charging</anim>
+		<accuracy>1.0</accuracy>
+		<impacteffect>effects\impacts\pierce</impacteffect>
+		<rate type="AbstractFlyingUnit">0.0</rate>
+		<rate type="All">1.0</rate>
+	</action>
+	<tactic>Default
+		<action priority="100">LeechBeam</action>
+		<attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><attackmovetype>AbstractWall</attackmovetype>
+	</tactic>
+</tactics>

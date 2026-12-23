@@ -341,6 +341,14 @@
             - GravitonTank: hovering land unit, slow, anti-siege
                 - GravitationalPull: onhiteffect pull Ship, AbstractSiegeWeapon, AbstractConstruct
                 - MagneticBeam: strong vs Building, instakill AbstractFlyingUnit
+              - HarvesterTank: hovering land unit, slow, siege hero
+                - chargedmodfiy: killreward stats duration
+                - LeechBeam
+            - HarvesterTank:
+                - hero futuretech siege unit
+                - veterancy unit: rof, maxhp
+                - LeechBeam: lifesteal building
+
             - DeathTower:
                 - RangedAttack: semi-auto ProjectileBallistaShot, ProjectilePharaohPrisest (SchematicsOfAdeptusMechanikus), anit-unit
                 - BeamAttack (SchematicsOfAdeptusMechanikus) : tesla electric charge release, ProjectileLightning

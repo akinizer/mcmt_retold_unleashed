@@ -365,6 +365,10 @@ ID = "STR_UNIT_GRAVITON_TANK_NAME"   ;   Str = "Graviton Tank"
 ID = "STR_UNIT_GRAVITON_TANK_SR"   ;   Str = "Magnetic Hover Unit"
 ID = "STR_UNIT_GRAVITON_TANK_LR"   ;   Str = "Graviton Tank is a finest craftmanship in the hands of Automaton Prof. Daedalus and artisans from Magnesia with applications of Automaton Propulsion Engines"
 
+ID = "STR_UNIT_HARVESTER_TANK_NAME"   ;   Str = "Harvester Tank"
+ID = "STR_UNIT_HARVESTER_TANK_SR"   ;   Str = "Adaptive Hover Unit"
+ID = "STR_UNIT_HARVESTER_TANK_LR"   ;   Str = "Graviton Tank is a finest craftmanship in the hands of Automaton Prof. Daedalus and artisans from Magnesia with applications of Automaton Propulsion Engines"
+
 ID = "STR_UNIT_HELEPOLIS_DEATH_TOWER_NAME"   ;   Str = "Death Tower"
 ID = "STR_UNIT_HELEPOLIS_DEATH_TOWER_VENERABLE_NAME"   ;   Str = "Venerable Death Tower"
 
@@ -1680,6 +1684,7 @@ ID = "STR_ABILITY_HUNTERSEEKER_BARRAGE_LR"   ;   Str = "This unit launches a vol
 
 ID = "STR_ACTION_GRAVITATIONALPULL"   ;   Str = "Gravitational Pull"
 ID = "STR_ACTION_MAGNETICBEAM"   ;   Str = "Magnetic Beam"
+ID = "STR_ACTION_LEECHBEAM"   ;   Str = "Leech Beam"
 
 ID = "STR_ACTION_DEMOLITION_ATTACK"   ;   Str = "Demolition Attack"
 ID = "STR_ACTION_DEFLECT_ATTACK"   ;   Str = "Deflect Attack"

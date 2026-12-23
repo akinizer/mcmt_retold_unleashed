@@ -1,10 +1,17 @@
 ==============================================================================
 ==================== PRIORITY-PLANS ==========================================
 ==============================================================================
+HarvesterTank:
+- command:
+    - propaganda: areaboost
+    - bunker: 5 passengers, hp scale by contained
+    - gattling: dependant, anti-air, volley numprojectile 2
+
 special:
 - ballista: ice lance switch mode
 - desolate tank: trail (drought), double projectile (vfx sand explosion)
 - obelisk: tesla obelisk upgrade, lightning attack
+- mechantoires: mecha hekantoires, gore attack onhiteffect spawn explosive area container, shading gold, statmodify hackarmor-
 - beast commander: 
     - default: rangedattack arrow
     - hawk strike: projectile, hawk walk anim
@@ -164,6 +171,29 @@ Fimbulwinter -> fenris alpha x1
 * colossaltitan: fanatic -> delayedtransform, explosion birth, firegiant hero 
 * bloodthirster: aztec covert, lifespan, winged humanoid mythunit, doubleaxe, jumpattack
 * goku: nezha -> umibozu teleport, shinobu fist attack, mountain giant kick, onmyoji rangedattack
+* benten
+ * echo = shinigami, shout ability, spawn echo lifespawn
+ * diamonhead = rockgiant, shoot rock, punch, shield, spawn trap
+ * graymatter = low hp, high speed, high bonusdamage vs building
+ * upgrade = umibozu, green laser
+ * swampfire = dryad, fireball, flamethrower, spawn carnivora (thorn attack)
+ * cannonbolt = armadillo (ability as default attack)
+ * bigchill = butterfly, ice breath, move air, disguise mode (kemyst, stealth)
+ * jetray = harpy, laser, flight / swim
+ * heatblast = firegiant, fireball, spawn firetornado
+ * ghostfreak = shade, stealth
+ * humungousaur = aztec titan
+ * wildmutt = fenriswolfbrood
+ * fourarms = hekantoires
+ * snareoh = mummy
+ * waybig = colossus
+ * terraspin = warturtle
+ * brainstorm = scorpionman, lightning attack, shield
+ * ripjaws = leviathan
+ * xlr8 = anubite, amphibious
+ * spidermonkey = monkey, snowball + caladria snare, jump, perforate (default attack)
+ * blitzwolfer = lykaonwolf, sonic howl (lykaonwolf birth animation as ability)
+
 
 === New Structures
 japanese\units\naval\ramming_wasen\ramming_wasen_hut_upgrade1 / 2 / 3
