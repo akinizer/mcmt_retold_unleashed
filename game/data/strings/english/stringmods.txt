@@ -1096,6 +1096,10 @@ ID = "STR_UNIT_CRETAN_ARCHER_NAME"   ;   Str = "Cretan Archer"
 ID = "STR_UNIT_CRETAN_ARCHER_SR"   ;   Str = "Ranged Infantry with a sharp blade"
 ID = "STR_UNIT_CRETAN_ARCHER_LR"   ;   Str = "Cretan Archers can utilize both bow archer and swordsmanship in battlefield"
 
+ID = "STR_UNIT_NAVAL_CRUISER_NAME"   ;   Str = "Naval Cruiser"
+ID = "STR_UNIT_NAVAL_CRUISER_SR"   ;   Str = "Aircraft Carrier with Harpies"
+ID = "STR_UNIT_NAVAL_CRUISER_LR"   ;   Str = "Harpies trained by professionals have been assigned to serve in cruiser ships to keep enemies in bay"
+
 // ATLANTEAN SPECIAL TECHS
 ID = "STR_TECH_SCHEMATICS_OF_ADEPTUSMECHANIKUS_NAME"   ;   Str = "Schematics of Adeptus Mechanikus"
 ID = "STR_TECH_SCHEMATICS_OF_ADEPTUSMECHANIKUS_LR"   ;   Str = "The brilliant techpriests join the research facility of Prof. Daedalus and improve capabilities of War Armory siege units."

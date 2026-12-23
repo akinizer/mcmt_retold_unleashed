@@ -4218,9 +4218,9 @@
 
     <!-- Atlantean Naval Units-->
 	<unit name="NavalCruiser">
-		<displaynameid>STR_UNIT_TRANSPORT_SHIP_ATLANTEAN_NAME</displaynameid>
-		<rollovertextid>STR_UNIT_TRANSPORT_SHIP_ATLANTEAN_LR</rollovertextid>
-		<shortrollovertextid>STR_UNIT_TRANSPORT_SHIP_ATLANTEAN_SR</shortrollovertextid>
+		<displaynameid>STR_UNIT_NAVAL_CRUISER_NAME</displaynameid>
+		<rollovertextid>STR_UNIT_NAVAL_CRUISER_LR</rollovertextid>
+		<shortrollovertextid>STR_UNIT_NAVAL_CRUISER_SR</shortrollovertextid>
 		<icon>resources\atlantean\player_color\units\transport_ship_atlantean_icon.png</icon>
 		<animfile>mcmt\units\pirates\cruiser\naval_cruiser.xml</animfile>
 		<soundsetfile>atlantean\vo\transport_ship_atlantean\transport_ship_atlantean.xml</soundsetfile>
