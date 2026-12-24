@@ -12,3 +12,5 @@ const int cShaderBlood = 9;
 type="sand / stone / freeze / blood / gold / ..."
 factor="1" sandy
 factor="9" very sandy
+
+// "undead" = eidolon
