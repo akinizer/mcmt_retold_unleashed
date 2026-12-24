@@ -1,0 +1,6 @@
+<animfile validation="strict">
+	<component>ModelComp<logic type="Tech"><none><assetreference type="TMModel"><file>greek\units\myth\harpy\harpy</file></assetreference></none><nepheleanharpy><assetreference type="TMModel"><file>greek\units\myth\harpy\harpy_upgrade</file></assetreference></nepheleanharpy></logic></component>
+	<anim>Idle<assetreference type="TMAnimation"><file>greek\units\myth\harpy\anim\harpy_idle_b</file></assetreference><component>ModelComp</component></anim>
+	<anim>RangedAttack<assetreference type="TMAnimation"><file>greek\units\myth\harpy\anim\harpy_attack_a</file><tag type="Attack">0.4</tag></assetreference><assetreference type="TMAnimation"><file>greek\units\myth\harpy\anim\harpy_attack_b</file><tag type="Attack">0.4</tag></assetreference><component>ModelComp</component></anim>
+    <anim>Walk<assetreference type="TMAnimation"><file>greek\units\myth\harpy\anim\harpy_walk</file></assetreference><component>ModelComp</component></anim>
+</animfile>

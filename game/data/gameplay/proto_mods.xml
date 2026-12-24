@@ -40797,7 +40797,7 @@
 	</unit>
 
 	<unit name="CustomDependantUnitHarpy">
-		<animfile>greek\units\myth\harpy\harpy.xml</animfile>
+		<animfile>mcmt\units\dependants\harpy_dependant.xml</animfile>
 		<soundsetfile>greek\vo\harpy\harpy.xml</soundsetfile>
 		<obstructionradiusx>0.1000</obstructionradiusx>
 		<obstructionradiusz>0.1000</obstructionradiusz>
@@ -40814,6 +40814,9 @@
 		<unittype>MythUnitRanged</unittype>
 		<unittype>MilitaryUnit</unittype>
 		<unittype>AbstractFlyingUnit</unittype>
+		<unittype>AbstractWarship</unittype>
+		<unittype>AbstractSiegeShip</unittype>
+		<unittype>Ranged</unittype>
 		<unittype>LogicalTypeExcludeFromLokiSpawn</unittype>
 
 		<unittype>LogicalTypeMythicMythUnit</unittype>
@@ -40821,6 +40824,9 @@
 		<unittype>LogicalTypeValidShiftingSandsTarget</unittype>
 		<unittype>LogicalTypeValidFrostTarget</unittype>
 		<unittype>LogicalTypeValidShockwaveTarget</unittype>
+		<unittype>LogicalTypeDependentMyth</unittype>
+		<unittype>SiegeLineUpgraded</unittype>
+
 		<flag>CorpseDecays</flag>
 		<flag>ShowGarrisonButton</flag>
 		<flag>DontRotateObstruction</flag>
